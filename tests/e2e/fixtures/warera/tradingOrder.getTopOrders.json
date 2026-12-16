@@ -1,0 +1,825 @@
+{
+  "scraps": {
+    "result": {
+      "data": {
+        "buyOrders": [
+          {
+            "_id": "6a92f17cccf84ea53c8dc45c",
+            "user": "69a54985fb66e8794c6f7f88",
+            "itemCode": "scraps",
+            "quantity": 7365,
+            "price": 0.222,
+            "offerAt": "2026-08-29T14:49:32.218Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92e36e8e533968950a5938",
+            "user": "699ca979d41f12e373807747",
+            "itemCode": "scraps",
+            "quantity": 12244,
+            "price": 0.222,
+            "offerAt": "2026-08-29T13:49:34.455Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a9301f921edac8e131ee1c6",
+            "user": "6970e014aadefa3717310850",
+            "itemCode": "scraps",
+            "quantity": 3000,
+            "price": 0.222,
+            "offerAt": "2026-08-29T15:59:53.816Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92f3b09b3b8b0e209ebda8",
+            "user": "69a83310ac07f31f07b9571c",
+            "itemCode": "scraps",
+            "quantity": 486,
+            "price": 0.222,
+            "offerAt": "2026-08-29T14:58:56.513Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92fc302d6148d6253c0c17",
+            "user": "699a2f8134ed213629574fd1",
+            "itemCode": "scraps",
+            "quantity": 20000,
+            "price": 0.222,
+            "offerAt": "2026-08-29T15:35:12.504Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92e9919217349f154918b2",
+            "user": "6980baba164c1577a1bc18a1",
+            "itemCode": "scraps",
+            "quantity": 16138,
+            "price": 0.222,
+            "offerAt": "2026-08-29T14:15:45.906Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92fac6762611220a9d8ee1",
+            "user": "698c843156f71dd4251dd168",
+            "itemCode": "scraps",
+            "quantity": 1000,
+            "price": 0.222,
+            "offerAt": "2026-08-29T15:29:10.967Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92f3e5c9871a7f5039925b",
+            "user": "69762228d2aa2e1e504b4e1e",
+            "itemCode": "scraps",
+            "quantity": 5000,
+            "price": 0.222,
+            "offerAt": "2026-08-29T14:59:49.874Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a8fcf510fec59967ed52877",
+            "user": "69a2cbe17542893906a322af",
+            "itemCode": "scraps",
+            "quantity": 1042,
+            "price": 0.222,
+            "offerAt": "2026-08-27T05:46:57.572Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92fcac254238d4d480f2d2",
+            "user": "6a281bb342faeb5fbc1c2281",
+            "itemCode": "scraps",
+            "quantity": 5000,
+            "price": 0.222,
+            "offerAt": "2026-08-29T15:37:16.730Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92f20023ee88d068419c3d",
+            "user": "69e7e2c35f9c121f5a3304fe",
+            "itemCode": "scraps",
+            "quantity": 18433,
+            "price": 0.222,
+            "offerAt": "2026-08-29T14:51:44.653Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92fb86962756a68a9c50b5",
+            "user": "6a4957f0a03143eb6a80351d",
+            "itemCode": "scraps",
+            "quantity": 100,
+            "price": 0.222,
+            "offerAt": "2026-08-29T15:32:22.553Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a9304a85b36fbefec49cb84",
+            "user": "683790641ba1d297514ffca2",
+            "itemCode": "scraps",
+            "quantity": 8100,
+            "price": 0.222,
+            "offerAt": "2026-08-29T16:11:20.315Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a9301712d6148d6253dfbd9",
+            "user": "6a149f8147e690de261d7750",
+            "itemCode": "scraps",
+            "quantity": 3000,
+            "price": 0.222,
+            "offerAt": "2026-08-29T15:57:37.759Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92fbe96a7915bb2ed01914",
+            "user": "698887aa9af25b35c742785b",
+            "itemCode": "scraps",
+            "quantity": 10000,
+            "price": 0.222,
+            "offerAt": "2026-08-29T15:34:01.487Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92a6963cae1e6586708447",
+            "user": "6a492e5b788ecd9b5cf8db77",
+            "itemCode": "scraps",
+            "quantity": 8063,
+            "price": 0.222,
+            "offerAt": "2026-08-29T09:29:58.602Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a8f7d12a7e0a946f93b03d0",
+            "user": "69af861a4e7dee1e1fe4391e",
+            "itemCode": "scraps",
+            "quantity": 900,
+            "price": 0.221,
+            "offerAt": "2026-08-26T23:56:02.918Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a8f8fea5352e440ce160f7c",
+            "user": "6a6645caa0e39dcd513b2939",
+            "itemCode": "scraps",
+            "quantity": 2430,
+            "price": 0.221,
+            "offerAt": "2026-08-27T01:16:26.451Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d16d8e5339689500d032",
+            "user": "691ed74bd9075fc1db542693",
+            "itemCode": "scraps",
+            "quantity": 3500,
+            "price": 0.221,
+            "offerAt": "2026-08-29T12:32:45.192Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a8f63be7a35cbffac93152a",
+            "user": "699981484520eb9ea24f1b8f",
+            "itemCode": "scraps",
+            "quantity": 500,
+            "price": 0.221,
+            "offerAt": "2026-08-26T22:07:58.241Z",
+            "type": "buy",
+            "__v": 0
+          }
+        ],
+        "sellOrders": [
+          {
+            "_id": "6a92d172962756a68a87f29e",
+            "user": "6a197ce34fe90d2c117ef5ac",
+            "itemCode": "scraps",
+            "quantity": 3866,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:32:50.008Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92be5f8e53396895f89df3",
+            "user": "688e2575779d04817c1d08a6",
+            "itemCode": "scraps",
+            "quantity": 4072,
+            "price": 0.223,
+            "offerAt": "2026-08-29T11:11:27.946Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92cc91ba5859e89be9450a",
+            "user": "69d77db06e6932077369692c",
+            "itemCode": "scraps",
+            "quantity": 16,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:12:01.867Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d285254238d4d4688848",
+            "user": "699ca979d41f12e373807747",
+            "itemCode": "scraps",
+            "quantity": 29385,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:37:25.468Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9276f58e53396895dd2f01",
+            "user": "69976f61223253f6ee245c9a",
+            "itemCode": "scraps",
+            "quantity": 4740,
+            "price": 0.223,
+            "offerAt": "2026-08-29T06:06:45.691Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d2400958f04de920849d",
+            "user": "69ab2eb2a626142a4a84c597",
+            "itemCode": "scraps",
+            "quantity": 1458,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:36:16.909Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92cba01849f32fbf047b31",
+            "user": "69752a2237c8a5424d02a3f9",
+            "itemCode": "scraps",
+            "quantity": 1169,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:08:00.937Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d87835ebdb104e784c26",
+            "user": "69d673aff7cc0387adb054d8",
+            "itemCode": "scraps",
+            "quantity": 342,
+            "price": 0.223,
+            "offerAt": "2026-08-29T13:02:48.795Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a927721374f58a1e239f916",
+            "user": "69d8a2fdab096e11d19dd1d6",
+            "itemCode": "scraps",
+            "quantity": 117,
+            "price": 0.223,
+            "offerAt": "2026-08-29T06:07:29.137Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9278724458094c7f77e127",
+            "user": "69fc8f856e9f9897d232b95d",
+            "itemCode": "scraps",
+            "quantity": 226,
+            "price": 0.223,
+            "offerAt": "2026-08-29T06:13:06.452Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d4850595be3303dc1985",
+            "user": "6a0aeadbdc1d79f4ca3e789b",
+            "itemCode": "scraps",
+            "quantity": 864,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:45:57.915Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a927062a164bc005063b432",
+            "user": "69762e2f54fc1e6e11da0870",
+            "mu": "697636e86fe3abaeb1a1c4a6",
+            "itemCode": "scraps",
+            "quantity": 22253,
+            "price": 0.223,
+            "offerAt": "2026-08-29T05:38:42.870Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d52b51b8f90218036fde",
+            "user": "6a1f5ba88bd7c7639103bbdf",
+            "itemCode": "scraps",
+            "quantity": 222,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:48:43.480Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d1f4f165b1f2b5be9857",
+            "user": "69ef2f9a98da303aefd8be31",
+            "itemCode": "scraps",
+            "quantity": 78,
+            "price": 0.223,
+            "offerAt": "2026-08-29T12:35:00.318Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d82b1849f32fbf077b87",
+            "user": "6a4f924f8681ad3ed26b2351",
+            "itemCode": "scraps",
+            "quantity": 527,
+            "price": 0.223,
+            "offerAt": "2026-08-29T13:01:31.353Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d934962756a68a8d0c61",
+            "user": "6a2b1d4ea35716c4248e4629",
+            "itemCode": "scraps",
+            "quantity": 36,
+            "price": 0.223,
+            "offerAt": "2026-08-29T13:05:56.844Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92d89d3cae1e6586855dde",
+            "user": "69a16022acd5ab212e02aa50",
+            "itemCode": "scraps",
+            "quantity": 20140,
+            "price": 0.223,
+            "offerAt": "2026-08-29T13:03:25.925Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9279358e53396895de2bc4",
+            "user": "6a65c9be5c4365f5045d0656",
+            "itemCode": "scraps",
+            "quantity": 536,
+            "price": 0.223,
+            "offerAt": "2026-08-29T06:16:21.542Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9274cb762611220a31614c",
+            "user": "69dce4232ab5020cade9a646",
+            "itemCode": "scraps",
+            "quantity": 16047,
+            "price": 0.223,
+            "offerAt": "2026-08-29T05:57:31.900Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92705a4458094c7f74c61e",
+            "user": "69762e2f54fc1e6e11da0870",
+            "itemCode": "scraps",
+            "quantity": 54593,
+            "price": 0.223,
+            "offerAt": "2026-08-29T05:38:34.030Z",
+            "type": "sell",
+            "__v": 0
+          }
+        ]
+      }
+    }
+  },
+  "iron": {
+    "result": {
+      "data": {
+        "buyOrders": [
+          {
+            "_id": "6a9274de374f58a1e23846e5",
+            "user": "6976313955afed608343674f",
+            "itemCode": "iron",
+            "quantity": 78000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T05:57:50.144Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a90219980a6b04979bbab6d",
+            "user": "69d760176a22eddb0bc06196",
+            "itemCode": "iron",
+            "quantity": 4375,
+            "price": 0.083,
+            "offerAt": "2026-08-27T11:38:01.674Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92713de32d856e77553aca",
+            "user": "6994d64b741046b14dde5765",
+            "itemCode": "iron",
+            "quantity": 1000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T05:42:21.698Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a927afdd887a93c7f19a1fc",
+            "user": "69bd2859e01eb03597e57935",
+            "itemCode": "iron",
+            "quantity": 300,
+            "price": 0.083,
+            "offerAt": "2026-08-29T06:23:57.044Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a91fb46d887a93c7fc26f4d",
+            "user": "69df5f192862fd757a800261",
+            "itemCode": "iron",
+            "quantity": 184119,
+            "price": 0.083,
+            "offerAt": "2026-08-28T21:19:02.377Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a927988bd9054fff360d8c9",
+            "user": "69a970bfc84ca0987b7d5512",
+            "itemCode": "iron",
+            "quantity": 1000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T06:17:44.964Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92638cdd99218fb517b7c9",
+            "user": "699b6434e4d9a8d1014205dd",
+            "itemCode": "iron",
+            "quantity": 283221,
+            "price": 0.083,
+            "offerAt": "2026-08-29T04:43:56.260Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a9280469217349f151fb50d",
+            "user": "69cd6685b45239c34ecaa21e",
+            "itemCode": "iron",
+            "quantity": 35000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T06:46:30.749Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a920a28f67ce85fff7ce640",
+            "user": "69d7a94a4336cd270ab7a6b8",
+            "country": "683ddd2c24b5a2e114af15d7",
+            "itemCode": "iron",
+            "quantity": 54089,
+            "price": 0.083,
+            "offerAt": "2026-08-28T22:22:32.909Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a9239bf4458094c7f6db4d6",
+            "user": "6935ea982d816363561717c4",
+            "itemCode": "iron",
+            "quantity": 11148,
+            "price": 0.083,
+            "offerAt": "2026-08-29T01:45:35.956Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a927cffe40e996f7077071f",
+            "user": "69e296e1c830caae56d2a681",
+            "itemCode": "iron",
+            "quantity": 5000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T06:32:31.519Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a91c4d11c9eb12d57185f19",
+            "user": "6829537b234adef6db137b05",
+            "itemCode": "iron",
+            "quantity": 9031,
+            "price": 0.083,
+            "offerAt": "2026-08-28T17:26:41.690Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a927ec3c018727c1d1b9bfd",
+            "user": "6910bc5e662e1b3015a5bcfc",
+            "itemCode": "iron",
+            "quantity": 1000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T06:40:03.059Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a92760b1d9d27a0a0aa2fc4",
+            "user": "68a8388f8a3b57cc953b67df",
+            "itemCode": "iron",
+            "quantity": 300,
+            "price": 0.083,
+            "offerAt": "2026-08-29T06:02:51.088Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a927ff00db752ce3b58860c",
+            "user": "69a21688fdc2d7ad303c792b",
+            "itemCode": "iron",
+            "quantity": 2000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T06:45:04.576Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a928854fc33e58cabe0d730",
+            "user": "6a2baa2d36cd77971776fb41",
+            "itemCode": "iron",
+            "quantity": 3000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T07:20:52.110Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a9283df35ebdb104e35460d",
+            "user": "69a16022acd5ab212e02aa50",
+            "itemCode": "iron",
+            "quantity": 50000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T07:01:51.126Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a925ecedd99218fb516a245",
+            "user": "6a110d54a85057d2aa1194b0",
+            "itemCode": "iron",
+            "quantity": 1000,
+            "price": 0.083,
+            "offerAt": "2026-08-29T04:23:42.810Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a91cf4151b8f90218a925c3",
+            "user": "697b9c4b9ca8338d835cdbf6",
+            "itemCode": "iron",
+            "quantity": 90233,
+            "price": 0.083,
+            "offerAt": "2026-08-28T18:11:13.941Z",
+            "type": "buy",
+            "__v": 0
+          },
+          {
+            "_id": "6a9069051849f32fbff8a7a6",
+            "user": "699860473ae3d2827083e394",
+            "itemCode": "iron",
+            "quantity": 19851,
+            "price": 0.083,
+            "offerAt": "2026-08-27T16:42:45.445Z",
+            "type": "buy",
+            "__v": 0
+          }
+        ],
+        "sellOrders": [
+          {
+            "_id": "6a922445c018727c1ddd59b7",
+            "user": "699ca979d41f12e373807747",
+            "itemCode": "iron",
+            "quantity": 128106,
+            "price": 0.084,
+            "offerAt": "2026-08-29T00:13:57.132Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a91f1ecf06ed28198d49c63",
+            "user": "69a316534fe4f615c0e548c6",
+            "itemCode": "iron",
+            "quantity": 7688,
+            "price": 0.084,
+            "offerAt": "2026-08-28T20:39:08.341Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9214838f08038f058b7f64",
+            "user": "69e014cda42e300f967711f0",
+            "itemCode": "iron",
+            "quantity": 74,
+            "price": 0.084,
+            "offerAt": "2026-08-28T23:06:43.435Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a922802bd9054fff32610b0",
+            "user": "6a30be1267eea9c450293731",
+            "itemCode": "iron",
+            "quantity": 3595,
+            "price": 0.084,
+            "offerAt": "2026-08-29T00:29:54.912Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a90a8b7ac27796ab3cb87d1",
+            "user": "69d7a94a4336cd270ab7a6b8",
+            "country": "683ddd2c24b5a2e114af15d7",
+            "itemCode": "iron",
+            "quantity": 18778,
+            "price": 0.084,
+            "offerAt": "2026-08-27T21:14:31.583Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9227b8ba5859e89bb9ae57",
+            "user": "69867885e4757698341452f4",
+            "itemCode": "iron",
+            "quantity": 1620,
+            "price": 0.084,
+            "offerAt": "2026-08-29T00:28:40.975Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a91f71c3cae1e6586407d0b",
+            "user": "698a54fe79718ccdf9e909cb",
+            "itemCode": "iron",
+            "quantity": 1000,
+            "price": 0.084,
+            "offerAt": "2026-08-28T21:01:16.007Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9233c2f06ed28198e90a99",
+            "user": "6a290959c7637906a737ce1d",
+            "itemCode": "iron",
+            "quantity": 336,
+            "price": 0.084,
+            "offerAt": "2026-08-29T01:20:02.239Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a91856d35ebdb104e70accf",
+            "user": "69a9be8d55e382b5568d1dc3",
+            "itemCode": "iron",
+            "quantity": 20184,
+            "price": 0.084,
+            "offerAt": "2026-08-28T12:56:13.433Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a91a60702f2f04bc18e077f",
+            "user": "69e7e2c35f9c121f5a3304fe",
+            "itemCode": "iron",
+            "quantity": 240356,
+            "price": 0.084,
+            "offerAt": "2026-08-28T15:15:19.337Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a922a4623eb7a33daaee3e4",
+            "user": "6a23721a127031914ec3c929",
+            "itemCode": "iron",
+            "quantity": 839,
+            "price": 0.084,
+            "offerAt": "2026-08-29T00:39:34.050Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a90234bb80871d861e68412",
+            "user": "6969696041d32ac9dd035da8",
+            "itemCode": "iron",
+            "quantity": 63393,
+            "price": 0.084,
+            "offerAt": "2026-08-27T11:45:15.613Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9231f51849f32fbfd35b33",
+            "user": "69761a72693b0f7fe89f1375",
+            "itemCode": "iron",
+            "quantity": 50,
+            "price": 0.084,
+            "offerAt": "2026-08-29T01:12:21.372Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92277b6c6a2559696edad1",
+            "user": "6a885c9bbc369239f921b7a1",
+            "itemCode": "iron",
+            "quantity": 600,
+            "price": 0.084,
+            "offerAt": "2026-08-29T00:27:39.013Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92338a2d7987e3b731943f",
+            "user": "6a3e8770399dcdd45a4fdd6d",
+            "itemCode": "iron",
+            "quantity": 860,
+            "price": 0.084,
+            "offerAt": "2026-08-29T01:19:06.057Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9237c8f06ed28198e9d124",
+            "user": "6a0ef7f877b6f4c397ef4027",
+            "itemCode": "iron",
+            "quantity": 182,
+            "price": 0.084,
+            "offerAt": "2026-08-29T01:37:12.267Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a92341b27f8767089491b79",
+            "user": "69cae3deadc33f11d8010682",
+            "itemCode": "iron",
+            "quantity": 378,
+            "price": 0.084,
+            "offerAt": "2026-08-29T01:21:31.765Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a91de3a3cae1e6586332815",
+            "user": "69ae75d8cbf2b5c1081bd65f",
+            "itemCode": "iron",
+            "quantity": 61273,
+            "price": 0.084,
+            "offerAt": "2026-08-28T19:15:06.467Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a90a6d0f67ce85fffd934cb",
+            "user": "6971435e1268dcc79dc74f06",
+            "itemCode": "iron",
+            "quantity": 51489,
+            "price": 0.084,
+            "offerAt": "2026-08-27T21:06:24.221Z",
+            "type": "sell",
+            "__v": 0
+          },
+          {
+            "_id": "6a9023301414219b9d4c6ba6",
+            "user": "69a54985fb66e8794c6f7f88",
+            "itemCode": "iron",
+            "quantity": 61868,
+            "price": 0.084,
+            "offerAt": "2026-08-27T11:44:48.489Z",
+            "type": "sell",
+            "__v": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+/* Trainer design tokens: warm paper, soft rounded cards, one warm accent, green only for confirmation. */
+:root {
+  --font-display: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, sans-serif;
+  /* For figures that sit in a column and need to line up; use sparingly. */
+  --font-mono: ui-monospace, "Cascadia Mono", "Segoe UI Mono", Consolas, monospace;
+
+  --surface-page: oklch(96% 0.012 85);
+  --surface-card: oklch(99% 0.004 85);
+  --surface-sunken: oklch(94% 0.010 82);
+  --surface-accent: oklch(96% 0.035 78);
+
+  --ink-strong: oklch(24% 0.018 68);
+  --ink: oklch(38% 0.014 68);
+  --ink-muted: oklch(56% 0.012 72);
+  --ink-faint: oklch(64% 0.012 74);
+
+  --accent: oklch(72% 0.115 62);
+  --accent-ink: oklch(38% 0.098 52);
+  --accent-border: oklch(78% 0.105 65);
+
+  --positive: oklch(52% 0.075 148);
+  --positive-soft: oklch(94% 0.03 148);
+  --caution: oklch(64% 0.115 72);
+  --danger: oklch(52% 0.135 28);
+  --danger-soft: oklch(95% 0.025 28);
+
+  --border: oklch(88% 0.010 80);
+  --border-strong: oklch(80% 0.014 78);
+
+  --card-shadow: 0 10px 30px oklch(40% 0.02 72 / 0.07);
+  --card-shadow-soft: 0 4px 14px oklch(40% 0.02 72 / 0.05);
+
+  /* Per-skill accents, matching the game's own colouring. */
+  --skill-production: oklch(62% 0.11 72);
+  --skill-companies: oklch(58% 0.10 68);
+  --skill-energy: oklch(56% 0.13 250);
+  --skill-management: oklch(52% 0.13 300);
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 18px;
+  --space-5: 26px;
+  --space-6: 40px;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.75rem;
+
+  --label-tracking: 0.08em;
+}

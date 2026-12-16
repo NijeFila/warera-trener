@@ -1,0 +1,14 @@
+{
+  "result": {
+    "data": {
+      "allowedRange": {
+        "min": 0.095314,
+        "max": 0.142972,
+        "average": 0.119143,
+        "source": "market"
+      },
+      "topOffer": 0.1419,
+      "topEligibleOffer": null
+    }
+  }
+}

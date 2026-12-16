@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Predmet">
+  <path fill="#eadfcf" stroke="#735d46" stroke-width="3" d="m32 5 23 13v28L32 59 9 46V18Z"/>
+  <path fill="none" stroke="#735d46" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m9 18 23 14 23-14M32 32v27"/>
+  <path fill="none" stroke="#fffaf2" stroke-linecap="round" stroke-width="3" d="m20 17 12-7 12 7" opacity=".8"/>
+</svg>

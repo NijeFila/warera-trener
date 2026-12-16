@@ -1,0 +1,424 @@
+{
+  "result": {
+    "data": {
+      "dates": {
+        "lastConnectionAt": "2026-08-29T16:09:07.633Z",
+        "lastNotificationsCheckAt": "2026-01-20T11:15:43.286Z",
+        "lastCountryMessageCheckAt": "2026-01-20T11:15:43.286Z",
+        "lastGlobalMessageCheckAt": "2026-01-20T11:15:43.286Z",
+        "lastEventsCheckAt": "2026-01-20T11:15:43.286Z",
+        "lastWorkOfferApplications": [
+          "2026-02-15T01:37:09.868Z",
+          "2026-02-16T21:47:43.867Z",
+          "2026-02-17T01:25:49.552Z"
+        ],
+        "lastHiresAt": [
+          "2026-01-21T11:08:57.395Z",
+          "2026-01-21T11:12:05.872Z",
+          "2026-01-22T10:41:04.231Z",
+          "2026-01-22T10:41:21.189Z",
+          "2026-01-23T01:09:35.089Z",
+          "2026-01-23T02:06:04.958Z",
+          "2026-01-27T11:18:03.615Z",
+          "2026-01-28T07:10:51.154Z",
+          "2026-01-29T12:03:05.437Z",
+          "2026-01-29T12:35:22.220Z",
+          "2026-02-11T14:10:47.456Z",
+          "2026-02-13T01:49:56.676Z",
+          "2026-02-17T18:11:50.971Z",
+          "2026-06-10T14:58:32.814Z",
+          "2026-06-18T16:54:11.772Z",
+          "2026-06-23T22:52:19.737Z"
+        ],
+        "lastWorkAt": "2026-08-29T14:29:18.073Z",
+        "lastCompanyJoinedAt": "2026-02-17T01:25:49.551Z",
+        "lastDailyRewardClaimedAt": "2026-08-17T00:01:27.928Z",
+        "lastHelpAskedAt": "2026-08-29T11:57:48.565Z",
+        "lastCitizenshipChangeAt": "2026-02-07T18:41:33.130Z",
+        "lastFiredFromGovAt": "2026-04-11T23:44:23.137Z",
+        "lastSkillsResetAt": "2026-08-16T00:10:36.123Z",
+        "lastSeenGovernmentAnnouncementAt": "2026-08-07T00:17:08.684Z",
+        "lastDailyCalendarClaimedAt": "2026-08-29T00:22:12.310Z",
+        "lastSeenAnnouncementAt": "2026-08-28T12:49:13.080Z",
+        "missionXpCompensatedAt": "2026-08-27T15:12:35.646Z"
+      },
+      "infos": {
+        "isPremium": true,
+        "premiumMonthsCount": 7,
+        "colorScheme": "brown",
+        "description": "NijeFila",
+        "font": "Permanent Marker",
+        "banner": "697ff419f7d18f941987ff35",
+        "presidentOf": "6813b6d446e731854c7ac7ba",
+        "congressMemberOf": "6813b6d446e731854c7ac7ba"
+      },
+      "missions": {
+        "claimedAt": {
+          "starting": "2026-01-21T13:47:17.568Z",
+          "weekly": "2026-08-24T12:18:35.638Z",
+          "daily": "2026-08-29T10:28:06.331Z"
+        },
+        "rerolledDailyMissions": 0,
+        "rerolledWeeklyMissions": 0,
+        "claimedCount": 2535,
+        "totalXpClaimed": 33270
+      },
+      "leveling": {
+        "level": 45,
+        "totalXp": 72310,
+        "dailyXpLeft": 100,
+        "availableSkillPoints": 4,
+        "spentSkillPoints": 176,
+        "totalSkillPoints": 180,
+        "freeReset": 0,
+        "xp": 72310,
+        "prestigeLevel": 0,
+        "prestige": 0
+      },
+      "preferences": {
+        "autoReplaceOnBreak": true,
+        "appFont": "Saira",
+        "appPattern": "none",
+        "locale": "sr",
+        "sfx": true,
+        "colorblind": false,
+        "autoEquipMode": "best",
+        "vibrations": true
+      },
+      "_id": "696f63df2b85f46da385ad36",
+      "username": "Fila",
+      "usernameLower": "fila",
+      "canOnboard": false,
+      "orgs": [],
+      "country": "6813b6d446e731854c7ac7ba",
+      "availableColorSchemes": [],
+      "shouldUpdateProfile": true,
+      "isActive": true,
+      "skills": {
+        "energy": {
+          "level": 8,
+          "currentBarValue": 26,
+          "value": 180,
+          "total": 180,
+          "hourlyBarRegen": 18,
+          "prestige": 0,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "totalAfterSoftCap": null
+        },
+        "health": {
+          "level": 5,
+          "currentBarValue": 1.9000000000001425,
+          "value": 150,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 150,
+          "totalAfterSoftCap": null,
+          "hourlyBarRegen": 15,
+          "prestige": 0
+        },
+        "hunger": {
+          "level": 4,
+          "currentBarValue": 0.6000000000000001,
+          "value": 8,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 8,
+          "totalAfterSoftCap": null,
+          "hourlyBarRegen": 0.8,
+          "prestige": 0
+        },
+        "attack": {
+          "level": 8,
+          "ammoPercent": 0,
+          "buffsPercent": 60,
+          "debuffsPercent": 0,
+          "militaryRankPercent": 26.75,
+          "value": 300,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 608,
+          "totalAfterSoftCap": null,
+          "prestige": 0
+        },
+        "companies": {
+          "level": 4,
+          "value": 6,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 6,
+          "totalAfterSoftCap": null,
+          "prestige": 0
+        },
+        "production": {
+          "level": 8,
+          "currentBarValue": 10,
+          "value": 54,
+          "total": 54,
+          "hourlyBarRegen": 5.4,
+          "prestige": 0,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "totalAfterSoftCap": null
+        },
+        "criticalChance": {
+          "level": 7,
+          "value": 45,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 45,
+          "totalAfterSoftCap": null,
+          "prestige": 0
+        },
+        "criticalDamages": {
+          "level": 6,
+          "value": 220,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 220,
+          "totalAfterSoftCap": null,
+          "prestige": 0
+        },
+        "armor": {
+          "level": 4,
+          "value": 24,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 24,
+          "totalAfterSoftCap": 38,
+          "prestige": 0
+        },
+        "precision": {
+          "level": 6,
+          "value": 80,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 80,
+          "totalAfterSoftCap": null,
+          "prestige": 0
+        },
+        "dodge": {
+          "level": 5,
+          "value": 20,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 20,
+          "totalAfterSoftCap": 33,
+          "prestige": 0
+        },
+        "lootChance": {
+          "level": 4,
+          "value": 13,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "total": 13,
+          "totalAfterSoftCap": null,
+          "prestige": 0
+        },
+        "management": {
+          "level": 2,
+          "value": 3,
+          "total": 3,
+          "prestige": 0,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "totalAfterSoftCap": null
+        },
+        "stamina": {
+          "level": 0,
+          "currentBarValue": 100,
+          "value": 100,
+          "total": 100,
+          "hourlyBarRegen": 10,
+          "prestige": 0,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "totalAfterSoftCap": null
+        },
+        "leadership": {
+          "level": 0,
+          "total": 0,
+          "prestige": 0,
+          "weapon": null,
+          "equipment": null,
+          "overflow": null,
+          "limited": null,
+          "totalAfterSoftCap": null
+        }
+      },
+      "emailVerified": true,
+      "militaryRank": 87,
+      "createdAt": "2026-01-20T11:15:43.288Z",
+      "updatedAt": "2026-08-29T16:09:36.527Z",
+      "__v": 1,
+      "finishedTours": {
+        "onboarding": true
+      },
+      "stats": {
+        "worksCount": 6375,
+        "damagesCount": 45904321,
+        "estimatedCompanyValues": 7001.875,
+        "estimatedInventoryValue": 360.384,
+        "estimatedWealth": 7443.302,
+        "gemsPurchased": 600,
+        "wealth": {
+          "companies": 13832.312,
+          "items": 6779.481,
+          "money": 2504.533,
+          "equipments": 2713.37,
+          "weapons": 1503.332,
+          "total": 27333.028
+        },
+        "case1": {
+          "byRarity": {
+            "common": 747,
+            "uncommon": 343,
+            "rare": 73,
+            "epic": 7
+          },
+          "openedCount": 1170
+        },
+        "case2": {
+          "byRarity": {
+            "epic": 4,
+            "uncommon": 12,
+            "rare": 4
+          },
+          "openedCount": 20
+        },
+        "dailyRewardBestStreak": 13,
+        "dailyRewardStreak": 13,
+        "milestoneTiersClaimed": 121,
+        "milestoneXpClaimed": 6910
+      },
+      "avatarUrl": "https://media.warera.io/avatars/696f63df2b85f46da385ad36-1774388676256-uybyttw3-static.gif",
+      "rankings": {
+        "userDamages": {
+          "value": 45780309,
+          "rank": 1721,
+          "tier": "platinum"
+        },
+        "weeklyUserDamages": {
+          "value": 10163503,
+          "rank": 181,
+          "tier": "diamond"
+        },
+        "userWealth": {
+          "value": 27333.028,
+          "rank": 3192,
+          "tier": "platinum"
+        },
+        "userLevel": {
+          "value": 72310,
+          "rank": 1213,
+          "tier": "platinum"
+        },
+        "userReferrals": {
+          "value": 7,
+          "rank": 244,
+          "tier": "diamond"
+        },
+        "userSubscribers": {
+          "value": 24,
+          "rank": 410,
+          "tier": "platinum"
+        },
+        "userTerrain": {
+          "value": 19,
+          "rank": 3599,
+          "tier": "silver"
+        },
+        "userPremiumMonths": {
+          "value": 7,
+          "rank": 212,
+          "tier": "diamond"
+        },
+        "userCasesOpened": {
+          "value": 1190,
+          "rank": 3309,
+          "tier": "gold"
+        },
+        "userGemsPurchased": {
+          "value": 600,
+          "rank": 774,
+          "tier": "bronze"
+        },
+        "userBounty": {
+          "value": 1567.100163,
+          "rank": 1382,
+          "tier": "platinum"
+        },
+        "userSkinsOwned": {
+          "value": 31,
+          "rank": 118,
+          "tier": "diamond"
+        },
+        "userMilestoneTiers": {
+          "value": 121,
+          "rank": 1650,
+          "tier": "platinum"
+        },
+        "userMissionsClaimed": {
+          "value": 2535,
+          "rank": 816,
+          "tier": "diamond"
+        }
+      },
+      "company": "682f3081b7511e36ed61bdb4",
+      "muMaxLevelRewarded": 0,
+      "animatedAvatarUrl": "https://media.warera.io/avatars/696f63df2b85f46da385ad36-1774388676256-uybyttw3.gif",
+      "equippedSkinKeys": {
+        "knife": "ctKnife",
+        "gun": "ctGun",
+        "rifle": "ctRifle",
+        "sniper": "ctSniper",
+        "tank": "ctTank",
+        "jet": "grimdarkJet",
+        "lightAmmo": "ctLightAmmo",
+        "ammo": "ctAmmo",
+        "heavyAmmo": "ctHeavyAmmo",
+        "helmet": "ctHelmet",
+        "chest": "ctChest",
+        "boots": "ctBoots",
+        "pants": "ctPants",
+        "gloves": "ctGloves"
+      },
+      "mu": "69ed5347de11e6b0a085d8bf",
+      "party": "69fb746cebe41b87c5a717a1",
+      "buffs": {
+        "buffCodes": [
+          "cocain"
+        ],
+        "buffEndAt": "2026-08-29T22:42:44.622Z"
+      }
+    }
+  }
+}

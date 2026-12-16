@@ -1,0 +1,402 @@
+{
+  "6a216faacd5f7939501617d7": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6ae28d65841341519bef0226",
+            "name": "Ana Đurić",
+            "company": "6a216faacd5f7939501617d7",
+            "wage": 0.067257,
+            "retireInDays": 3,
+            "companyDisabled": false,
+            "estimate": {
+              "production": 1,
+              "wage": 0.067257,
+              "itemCode": "limestone"
+            },
+            "happinessBreakdown": {
+              "value": 53.33,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 23
+            },
+            "toolItem": {
+              "state": 86.6,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "limestone",
+          "production": 1,
+          "wageCost": 0.067257,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a25f70d9cb6a6b9f90e210a": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6ae3bd457610dffde7ee1678",
+            "name": "Dragan Kostić",
+            "company": "6a25f70d9cb6a6b9f90e210a",
+            "wage": 0.141421,
+            "retireInDays": 2,
+            "companyDisabled": false,
+            "estimate": {
+              "production": 1.93,
+              "wage": 0.141421,
+              "itemCode": "concrete"
+            },
+            "happinessBreakdown": {
+              "value": 55.33,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 25
+            },
+            "toolItem": {
+              "state": 94.6,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "concrete",
+          "production": 1.93,
+          "wageCost": 0.141421,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a2c4b52125b7d69913e52f8": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6aecd60540bc3d07da831a90",
+            "name": "Zoran Živković",
+            "company": "6a2c4b52125b7d69913e52f8",
+            "wage": 0.204633,
+            "retireInDays": 10,
+            "companyDisabled": false,
+            "estimate": {
+              "production": 4.78,
+              "wage": 0.204633,
+              "itemCode": "limestone"
+            },
+            "happinessBreakdown": {
+              "value": 65.25,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 20
+            },
+            "toolItem": {
+              "state": 51.2,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "limestone",
+          "production": 4.78,
+          "wageCost": 0.204633,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a4139eda8be885e7736a535": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6aee0f4ecbd8c572af689d54",
+            "name": "Bojana Kovačević",
+            "company": "6a4139eda8be885e7736a535",
+            "wage": 0.289897,
+            "retireInDays": 5,
+            "companyDisabled": true,
+            "estimate": {
+              "production": 0,
+              "wage": 0.289897,
+              "itemCode": "steel"
+            },
+            "happinessBreakdown": {
+              "value": 69.33,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 11
+            },
+            "toolItem": {
+              "state": 50.2,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "steel",
+          "production": 0,
+          "wageCost": 0,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6970dbe52b85f46da31bbb6c": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6b120b610ded92ece37184d9",
+            "name": "Ivona Todorović",
+            "company": "6970dbe52b85f46da31bbb6c",
+            "wage": 0.072504,
+            "retireInDays": 34,
+            "companyDisabled": false,
+            "estimate": {
+              "production": 1.41,
+              "wage": 0.072504,
+              "itemCode": "iron"
+            },
+            "happinessBreakdown": {
+              "value": 55.165,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 19
+            },
+            "toolItem": {
+              "state": 6.4,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "iron",
+          "production": 1.41,
+          "wageCost": 0.072504,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a50d4ba33367b0166ea9760": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6ae4f0a54d65d524594a471c",
+            "name": "Strahinja Ivanović",
+            "company": "6a50d4ba33367b0166ea9760",
+            "wage": 0.132558,
+            "retireInDays": 7,
+            "companyDisabled": false,
+            "estimate": {
+              "production": 1.81,
+              "wage": 0.132558,
+              "itemCode": "steel"
+            },
+            "happinessBreakdown": {
+              "value": 47.33,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 12
+            },
+            "toolItem": {
+              "state": 73.6,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "steel",
+          "production": 1.81,
+          "wageCost": 0.132558,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a18bf5f3d36d72fe62fe31e": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6ae1b9f68f9cdee24beec9a3",
+            "name": "Mihailo Kovčin",
+            "company": "6a18bf5f3d36d72fe62fe31e",
+            "wage": 0.237069,
+            "retireInDays": 3,
+            "companyDisabled": true,
+            "estimate": {
+              "production": 0,
+              "wage": 0.237069,
+              "itemCode": "petroleum"
+            },
+            "happinessBreakdown": {
+              "value": 55.33,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 13
+            },
+            "toolItem": {
+              "state": 73.6,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "petroleum",
+          "production": 0,
+          "wageCost": 0,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a18bed17a6a7886fda0a68b": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6ae4f0b4cddf4fdaf2faa4c3",
+            "name": "Bojan Janković",
+            "company": "6a18bed17a6a7886fda0a68b",
+            "wage": 0.186269,
+            "retireInDays": 8,
+            "companyDisabled": true,
+            "estimate": {
+              "production": 0,
+              "wage": 0.186269,
+              "itemCode": "oil"
+            },
+            "happinessBreakdown": {
+              "value": 64.25,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 16
+            },
+            "toolItem": {
+              "state": 6,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "oil",
+          "production": 0,
+          "wageCost": 0,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a1e10b7619f35638cfa0ffb": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6ae7b9830271773a01035c7a",
+            "name": "Marina Zdravković",
+            "company": "6a1e10b7619f35638cfa0ffb",
+            "wage": 0.403304,
+            "retireInDays": 8,
+            "companyDisabled": true,
+            "estimate": {
+              "production": 0,
+              "wage": 0.403304,
+              "itemCode": "lead"
+            },
+            "happinessBreakdown": {
+              "value": 58.25,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 18
+            },
+            "toolItem": {
+              "state": 73.6,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "lead",
+          "production": 0,
+          "wageCost": 0,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  },
+  "6a1b51a0631d5ec46e599f62": {
+    "result": {
+      "data": {
+        "employees": [
+          {
+            "_id": "6aee0ef240bc3d07dacc936c",
+            "name": "Marina Milenković",
+            "company": "6a1b51a0631d5ec46e599f62",
+            "wage": 0.204919,
+            "retireInDays": 15,
+            "companyDisabled": false,
+            "estimate": {
+              "production": 2.79,
+              "wage": 0.204919,
+              "itemCode": "iron"
+            },
+            "happinessBreakdown": {
+              "value": 46.33,
+              "quitChance": 0
+            },
+            "toolStatus": {
+              "isBroken": false,
+              "bonusPercent": 31
+            },
+            "toolItem": {
+              "state": 94.6,
+              "maxState": 100
+            }
+          }
+        ],
+        "hourly": {
+          "itemCode": "iron",
+          "production": 2.79,
+          "wageCost": 0.204919,
+          "managerCost": 0,
+          "cap": 1
+        }
+      }
+    }
+  }
+}

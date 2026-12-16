@@ -1,0 +1,254 @@
+{
+  "6a216faacd5f7939501617d7": {
+    "result": {
+      "data": {
+        "_id": "6a216faacd5f7939501617d7",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b70a9403bc4170a5d9f0",
+        "itemCode": "limestone",
+        "isFull": false,
+        "name": "DUSANEEEEEEEEEEEE",
+        "concreteInvested": 300,
+        "production": 19.27500000000008,
+        "activeUpgradeLevels": {
+          "storage": 1,
+          "automatedEngine": 6,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-06-04T12:29:30.583Z",
+        "updatedAt": "2026-08-29T16:02:55.379Z",
+        "__v": 0,
+        "estimatedValue": 1506.0942835990093,
+        "movedUpAt": "2026-07-10T11:17:51.993Z",
+        "freeMoves": 1
+      }
+    }
+  },
+  "6a25f70d9cb6a6b9f90e210a": {
+    "result": {
+      "data": {
+        "_id": "6a25f70d9cb6a6b9f90e210a",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b7069403bc4170a5d7e9",
+        "itemCode": "concrete",
+        "isFull": false,
+        "name": "Ladan Beton",
+        "concreteInvested": 350,
+        "production": 28.48749999999948,
+        "activeUpgradeLevels": {
+          "storage": 1,
+          "automatedEngine": 6,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-06-07T22:56:13.378Z",
+        "updatedAt": "2026-08-29T16:02:55.380Z",
+        "__v": 0,
+        "estimatedValue": 1587.7045996894656,
+        "movedUpAt": "2026-07-10T11:17:48.406Z",
+        "freeMoves": 1
+      }
+    }
+  },
+  "6a2c4b52125b7d69913e52f8": {
+    "result": {
+      "data": {
+        "_id": "6a2c4b52125b7d69913e52f8",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b70a9403bc4170a5d9f0",
+        "itemCode": "limestone",
+        "isFull": false,
+        "name": "NIJEFILA",
+        "concreteInvested": 400,
+        "production": 20.085000000000466,
+        "activeUpgradeLevels": {
+          "storage": 1,
+          "automatedEngine": 6,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-06-12T18:09:22.670Z",
+        "updatedAt": "2026-08-29T16:02:55.380Z",
+        "__v": 0,
+        "estimatedValue": 1669.3149157799219,
+        "movedUpAt": "2026-07-10T11:17:46.445Z",
+        "freeMoves": 0
+      }
+    }
+  },
+  "6a4139eda8be885e7736a535": {
+    "result": {
+      "data": {
+        "_id": "6a4139eda8be885e7736a535",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b7039403bc4170a5d690",
+        "itemCode": "steel",
+        "isFull": false,
+        "name": "BAS CELIK",
+        "concreteInvested": 450,
+        "production": 5.409999999999911,
+        "activeUpgradeLevels": {
+          "storage": 1,
+          "automatedEngine": 5,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-06-28T15:12:45.155Z",
+        "updatedAt": "2026-08-29T15:30:45.522Z",
+        "__v": 0,
+        "estimatedValue": 1226.3149675832703,
+        "movedUpAt": "2026-07-10T11:17:44.613Z",
+        "disabledAt": "2026-08-16T00:10:36.128Z",
+        "freeMoves": 0
+      }
+    }
+  },
+  "6970dbe52b85f46da31bbb6c": {
+    "result": {
+      "data": {
+        "_id": "6970dbe52b85f46da31bbb6c",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b7089403bc4170a5d8d3",
+        "itemCode": "iron",
+        "isFull": false,
+        "name": "STENA LIGNJOSLAVE",
+        "concreteInvested": 100,
+        "production": 18.532500000000084,
+        "activeUpgradeLevels": {
+          "storage": 2,
+          "automatedEngine": 6,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-01-21T14:00:05.284Z",
+        "updatedAt": "2026-08-29T16:02:55.369Z",
+        "__v": 0,
+        "estimatedValue": 1196.047089996156,
+        "movedUpAt": "2026-07-10T11:17:42.364Z",
+        "freeMoves": 0
+      }
+    }
+  },
+  "6a50d4ba33367b0166ea9760": {
+    "result": {
+      "data": {
+        "_id": "6a50d4ba33367b0166ea9760",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "683ddd3f36dbc90b7804757d",
+        "itemCode": "steel",
+        "isFull": false,
+        "name": "MAN OF FILA",
+        "concreteInvested": 500,
+        "production": 26.134999999999966,
+        "activeUpgradeLevels": {
+          "storage": 1,
+          "automatedEngine": 7,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-07-10T11:17:14.624Z",
+        "updatedAt": "2026-08-29T16:02:55.386Z",
+        "__v": 0,
+        "movedUpAt": "2026-07-10T11:17:21.356Z",
+        "estimatedValue": 2881.75607653505,
+        "freeMoves": 0
+      }
+    }
+  },
+  "6a18bf5f3d36d72fe62fe31e": {
+    "result": {
+      "data": {
+        "_id": "6a18bf5f3d36d72fe62fe31e",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b7049403bc4170a5d73b",
+        "itemCode": "petroleum",
+        "isFull": false,
+        "name": "WV-29C78B",
+        "concreteInvested": 150,
+        "production": 0.30999999999997385,
+        "activeUpgradeLevels": {
+          "storage": 2,
+          "automatedEngine": 5,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-05-28T22:19:11.460Z",
+        "updatedAt": "2026-08-29T15:30:45.510Z",
+        "__v": 0,
+        "estimatedValue": 753.0471417995046,
+        "movedUpAt": "2026-07-08T02:55:45.004Z",
+        "disabledAt": "2026-08-16T00:12:44.391Z",
+        "freeMoves": 0
+      }
+    }
+  },
+  "6a18bed17a6a7886fda0a68b": {
+    "result": {
+      "data": {
+        "_id": "6a18bed17a6a7886fda0a68b",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b7099403bc4170a5d9a8",
+        "itemCode": "oil",
+        "isFull": false,
+        "name": "Fila",
+        "concreteInvested": 100,
+        "production": 0.4899999999996396,
+        "activeUpgradeLevels": {
+          "storage": 3,
+          "automatedEngine": 5,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-05-28T22:16:49.183Z",
+        "updatedAt": "2026-08-29T15:30:45.510Z",
+        "__v": 0,
+        "estimatedValue": 704.2249672269926,
+        "movedUpAt": "2026-07-08T02:55:42.728Z",
+        "disabledAt": "2026-08-16T00:12:46.708Z",
+        "freeMoves": 0
+      }
+    }
+  },
+  "6a1e10b7619f35638cfa0ffb": {
+    "result": {
+      "data": {
+        "_id": "6a1e10b7619f35638cfa0ffb",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b7059403bc4170a5d76b",
+        "itemCode": "lead",
+        "isFull": false,
+        "name": "ROOXAAANEEE",
+        "concreteInvested": 250,
+        "production": 0.009999999999877218,
+        "activeUpgradeLevels": {
+          "storage": 2,
+          "automatedEngine": 5,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-06-01T23:07:35.968Z",
+        "updatedAt": "2026-08-29T15:30:45.515Z",
+        "__v": 0,
+        "estimatedValue": 916.2677739804174,
+        "disabledAt": "2026-08-16T00:12:49.710Z",
+        "freeMoves": 0
+      }
+    }
+  },
+  "6a1b51a0631d5ec46e599f62": {
+    "result": {
+      "data": {
+        "_id": "6a1b51a0631d5ec46e599f62",
+        "user": "696f63df2b85f46da385ad36",
+        "region": "6813b7089403bc4170a5d8dc",
+        "itemCode": "iron",
+        "isFull": false,
+        "name": "codex-verify-633fca",
+        "concreteInvested": 200,
+        "production": 18.40249999999942,
+        "activeUpgradeLevels": {
+          "storage": 3,
+          "automatedEngine": 6,
+          "breakRoom": 1
+        },
+        "createdAt": "2026-05-30T21:07:44.288Z",
+        "updatedAt": "2026-08-29T16:02:55.379Z",
+        "__v": 0,
+        "estimatedValue": 1392.055863695013,
+        "freeMoves": 0
+      }
+    }
+  }
+}

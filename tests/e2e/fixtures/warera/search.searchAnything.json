@@ -1,0 +1,19 @@
+{
+  "result": {
+    "data": {
+      "userIds": [
+        "696f63df2b85f46da385ad36"
+      ],
+      "muIds": [],
+      "countryIds": [],
+      "regionIds": [
+        "6813b7099403bc4170a5d95a"
+      ],
+      "partyIds": [
+        "69f99bf87b637b56d9870886"
+      ],
+      "allianceIds": [],
+      "hasData": true
+    }
+  }
+}

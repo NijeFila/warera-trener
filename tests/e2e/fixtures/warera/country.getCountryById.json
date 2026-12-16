@@ -1,0 +1,1360 @@
+{
+  "6813b6d546e731854c7ac865": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 6.9,
+          "market": 0,
+          "selfWork": 15
+        },
+        "unrest": {
+          "bar": 6,
+          "lastContributionAt": "2026-08-29T03:46:32.598Z",
+          "barMax": 17697
+        },
+        "_id": "6813b6d546e731854c7ac865",
+        "name": "Ukraine",
+        "code": "ua",
+        "money": 34.93685000000599,
+        "orgs": [
+          "6813b6f23e57e0601e792da9"
+        ],
+        "allies": [
+          "6813b6d446e731854c7ac7b6",
+          "6813b6d546e731854c7ac86b",
+          "6813b6d446e731854c7ac7ba",
+          "683ddd2c24b5a2e114af15c7",
+          "6813b6d546e731854c7ac85c",
+          "6813b6d446e731854c7ac79c",
+          "6813b6d446e731854c7ac7aa",
+          "687eab339142f76907295e4e",
+          "6813b6d546e731854c7ac82f",
+          "6813b6d446e731854c7ac79e",
+          "6813b6d546e731854c7ac889",
+          "6813b6d546e731854c7ac899",
+          "6813b6d546e731854c7ac8a3",
+          "6813b6d546e731854c7ac829"
+        ],
+        "warsWith": [
+          "6813b6d446e731854c7ac7e8",
+          "6813b6d446e731854c7ac7bc",
+          "6813b6d446e731854c7ac7a2",
+          "6813b6d446e731854c7ac7be",
+          "6813b6d546e731854c7ac845",
+          "6813b6d546e731854c7ac8ce",
+          "6813b6d546e731854c7ac868",
+          "6813b6d546e731854c7ac842",
+          "6873d0ea1758b40e712b5ee9",
+          "6813b6d546e731854c7ac8a6"
+        ],
+        "scheme": "amber",
+        "mapAccent": "light",
+        "__v": 393,
+        "strategicResources": {
+          "resources": {
+            "gold": [
+              "6813b7049403bc4170a5d71a",
+              "6813b70b9403bc4170a5dac2"
+            ],
+            "coal": [
+              "6813b70a9403bc4170a5da2c"
+            ],
+            "rareEarths": [
+              "683ddd3d36dbc90b7804748b"
+            ],
+            "uranium": [
+              "683ddd3e36dbc90b78047543"
+            ],
+            "diamonds": [
+              "683ddd3d36dbc90b78047451"
+            ],
+            "lithium": [
+              "6813b70a9403bc4170a5da05"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 30.5,
+            "developmentPercent": 30.5
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 16,
+            "rank": 4,
+            "tier": "diamond"
+          },
+          "countryDamages": {
+            "value": 7689709227,
+            "rank": 9,
+            "tier": "diamond"
+          },
+          "weeklyCountryDamages": {
+            "value": 410352780,
+            "rank": 11,
+            "tier": "platinum"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 1492191.9272727272,
+            "rank": 54,
+            "tier": "gold"
+          },
+          "countryDevelopment": {
+            "value": 521.7099999999999,
+            "rank": 8,
+            "tier": "diamond"
+          },
+          "countryActivePopulation": {
+            "value": 275,
+            "rank": 15,
+            "tier": "platinum"
+          },
+          "countryWealth": {
+            "value": 22609.140917658264,
+            "rank": 17,
+            "tier": "platinum"
+          },
+          "countryBounty": {
+            "value": 182662.16372172776,
+            "rank": 21,
+            "tier": "platinum"
+          },
+          "countryProductionBonus": {
+            "value": 30.5,
+            "rank": 1,
+            "tier": "master"
+          }
+        },
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "discordUrl": "https://discord.gg/vrArB2hxnN",
+        "specializedItem": "limestone",
+        "pinnedArticle": "69b86073ac25743c3ff67464",
+        "nonAggressionUntil": {
+          "6813b6d546e731854c7ac82f": "2026-06-05T19:25:06.233Z",
+          "6813b6d446e731854c7ac7b6": "2026-05-25T19:58:12.368Z",
+          "6813b6d546e731854c7ac811": "2026-05-22T18:16:05.002Z",
+          "6813b6d446e731854c7ac7f5": "2026-05-22T18:16:14.361Z",
+          "6813b6d446e731854c7ac80e": "2026-05-22T18:16:18.947Z",
+          "6813b6d446e731854c7ac7a8": "2026-06-05T19:36:13.212Z",
+          "6813b6d546e731854c7ac85c": "2026-06-10T22:12:12.557Z",
+          "687eab339142f76907295e50": "2026-05-29T21:33:13.640Z",
+          "6813b6d446e731854c7ac7ba": "2026-06-10T21:31:21.981Z",
+          "6813b6d446e731854c7ac7f2": "2026-05-29T21:49:56.801Z",
+          "6813b6d546e731854c7ac817": "2026-05-24T21:25:01.749Z",
+          "6813b6d446e731854c7ac79e": "2026-06-08T18:53:07.309Z",
+          "6813b6d446e731854c7ac802": "2026-06-07T20:17:27.744Z",
+          "6813b6d546e731854c7ac8dd": "2026-05-28T15:54:11.625Z",
+          "683ddd2c24b5a2e114af15b5": "2026-05-29T21:33:05.934Z",
+          "683ddd2c24b5a2e114af15c7": "2026-06-10T22:56:16.241Z",
+          "6813b6d446e731854c7ac79c": "2026-06-05T04:15:46.598Z",
+          "6873d0ea1758b40e712b5f49": "2026-06-07T20:17:29.428Z",
+          "6813b6d446e731854c7ac7aa": "2026-06-05T19:25:03.473Z",
+          "683ddd2c24b5a2e114af1606": "2026-06-09T20:52:12.320Z",
+          "6813b6d546e731854c7ac889": "2026-06-11T19:03:55.288Z",
+          "683ddd2c24b5a2e114af15bf": "2026-09-01T14:30:27.244Z",
+          "6813b6d446e731854c7ac7a0": "2026-07-11T12:15:21.662Z",
+          "6813b6d446e731854c7ac7a4": "2026-07-12T02:34:45.462Z",
+          "683ddd2c24b5a2e114af15c3": "2026-08-26T14:38:04.740Z",
+          "6813b6d446e731854c7ac7ae": "2026-08-16T18:08:38.239Z",
+          "6813b6d446e731854c7ac805": "2026-08-18T07:55:48.344Z",
+          "6813b6d446e731854c7ac7b2": "2026-08-20T14:49:29.444Z",
+          "6813b6d446e731854c7ac7eb": "2026-08-25T11:43:02.681Z",
+          "6813b6d546e731854c7ac8d1": "2026-08-27T12:20:31.973Z"
+        },
+        "enemy": "6813b6d446e731854c7ac7a2",
+        "coreDevelopment": 353.9463864489828,
+        "averageDevelopment": 437.83,
+        "currentDevelopment": 521.71,
+        "allianceId": "6a2966e8f0f195d344d5158c",
+        "currentPopulation": 280,
+        "defensivePacts": [
+          "6813b6d446e731854c7ac7b6",
+          "6813b6d446e731854c7ac7ba",
+          "6813b6d446e731854c7ac80e",
+          "6813b6d546e731854c7ac85c",
+          "683ddd2c24b5a2e114af15c1",
+          "683ddd2c24b5a2e114af15c7",
+          "6813b6d546e731854c7ac8d4",
+          "6813b6d546e731854c7ac811",
+          "6813b6d546e731854c7ac814",
+          "6813b6d446e731854c7ac7f5",
+          "6813b6d446e731854c7ac79e",
+          "6873d0ea1758b40e712b5f16",
+          "6813b6d546e731854c7ac899",
+          "6813b6d546e731854c7ac829",
+          "6813b6d546e731854c7ac82f",
+          "6813b6d546e731854c7ac8da"
+        ],
+        "rulingParty": "6990703a045f90d97978b49c"
+      }
+    }
+  },
+  "6813b6d546e731854c7ac83c": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 9,
+          "market": 10,
+          "selfWork": 0.01
+        },
+        "dates": {
+          "lastAllianceLeftAt": "2026-06-20T23:08:01.189Z"
+        },
+        "unrest": {
+          "barMax": 7525,
+          "bar": 1196,
+          "lastContributionAt": "2026-08-29T10:00:44.926Z"
+        },
+        "_id": "6813b6d546e731854c7ac83c",
+        "name": "Chile",
+        "code": "cl",
+        "money": 2454.540299999972,
+        "orgs": [
+          "6813b6f03e57e0601e792d27"
+        ],
+        "allies": [
+          "6813b6d546e731854c7ac852"
+        ],
+        "warsWith": [
+          "6813b6d446e731854c7ac7aa",
+          "6813b6d546e731854c7ac868",
+          "683ddd2c24b5a2e114af15c7",
+          "6813b6d546e731854c7ac8bb",
+          "6813b6d546e731854c7ac858",
+          "6813b6d546e731854c7ac8b8",
+          "6813b6d546e731854c7ac82f",
+          "6813b6d546e731854c7ac8a3",
+          "6873d0ea1758b40e712b5f16",
+          "6813b6d546e731854c7ac8a6",
+          "6873d0ea1758b40e712b5f67",
+          "6813b6d446e731854c7ac79e",
+          "6813b6d546e731854c7ac855",
+          "6813b6d446e731854c7ac80b"
+        ],
+        "scheme": "red",
+        "mapAccent": "normal",
+        "__v": 225,
+        "strategicResources": {
+          "resources": {
+            "diamonds": [
+              "6813b70b9403bc4170a5da8c"
+            ],
+            "rareEarths": [
+              "6813b7079403bc4170a5d87f"
+            ],
+            "lithium": [
+              "6813b7089403bc4170a5d933"
+            ],
+            "uranium": [
+              "6813b7099403bc4170a5d9a2"
+            ],
+            "gold": [
+              "683ddd3e36dbc90b780474f5"
+            ],
+            "coal": [
+              "696a81f5882256e1db118224"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 30,
+            "developmentPercent": 30
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 21,
+            "rank": 2,
+            "tier": "diamond"
+          },
+          "countryDamages": {
+            "value": 3779486418,
+            "rank": 21,
+            "tier": "platinum"
+          },
+          "weeklyCountryDamages": {
+            "value": 76718187,
+            "rank": 54,
+            "tier": "gold"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 752139.0882352941,
+            "rank": 98,
+            "tier": "bronze"
+          },
+          "countryDevelopment": {
+            "value": 280.62,
+            "rank": 19,
+            "tier": "platinum"
+          },
+          "countryActivePopulation": {
+            "value": 102,
+            "rank": 34,
+            "tier": "platinum"
+          },
+          "countryWealth": {
+            "value": 12120.836027556838,
+            "rank": 37,
+            "tier": "gold"
+          },
+          "countryBounty": {
+            "value": 216524.30517877964,
+            "rank": 18,
+            "tier": "platinum"
+          },
+          "countryProductionBonus": {
+            "value": 30,
+            "rank": 3,
+            "tier": "diamond"
+          }
+        },
+        "currentBattleOrder": "6872e918a4c59ecc583ecad2",
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "discordUrl": "https://discord.gg/c3XY2FzS3B",
+        "specializedItem": "concrete",
+        "nonAggressionUntil": {
+          "6813b6d446e731854c7ac7a0": "2026-05-24T20:03:20.561Z",
+          "6813b6d546e731854c7ac84b": "2026-05-25T01:17:16.859Z",
+          "6813b6d546e731854c7ac85f": "2026-05-26T00:04:30.795Z",
+          "683ddd2c24b5a2e114af15d7": "2026-05-26T14:40:05.059Z",
+          "6813b6d446e731854c7ac79a": "2026-05-26T17:59:41.021Z",
+          "6813b6d546e731854c7ac855": "2026-05-31T01:52:48.327Z",
+          "6873d0ea1758b40e712b5f1f": "2026-05-31T10:35:24.610Z",
+          "683ddd2c24b5a2e114af15c3": "2026-05-31T12:35:20.550Z",
+          "6813b6d446e731854c7ac79e": "2026-05-31T14:08:00.958Z",
+          "6813b6d446e731854c7ac7a2": "2026-06-10T03:48:55.973Z",
+          "6873d0ea1758b40e712b5ee9": "2026-06-06T12:49:00.523Z",
+          "6813b6d446e731854c7ac7b4": "2026-06-06T12:49:02.757Z",
+          "6813b6d546e731854c7ac883": "2026-08-16T08:52:10.802Z",
+          "6813b6d546e731854c7ac81d": "2026-08-25T18:00:07.269Z",
+          "6813b6d546e731854c7ac8ac": "2026-06-08T20:40:22.078Z",
+          "6813b6d546e731854c7ac87d": "2026-06-10T00:01:09.420Z",
+          "6813b6d546e731854c7ac899": "2026-06-10T15:10:07.045Z",
+          "6813b6d446e731854c7ac7b8": "2026-06-10T17:28:36.363Z",
+          "6813b6d546e731854c7ac832": "2026-07-31T15:05:00.215Z",
+          "683ddd2c24b5a2e114af1603": "2026-06-15T19:18:44.539Z",
+          "6873d0ea1758b40e712b5f79": "2026-06-16T22:01:26.802Z",
+          "6813b6d546e731854c7ac8b2": "2026-06-21T22:06:59.076Z",
+          "6813b6d446e731854c7ac7e5": "2026-06-26T23:12:38.895Z",
+          "6813b6d546e731854c7ac83f": "2026-07-08T21:45:14.045Z",
+          "6813b6d546e731854c7ac8c4": "2026-07-11T16:49:45.723Z",
+          "6813b6d546e731854c7ac8a9": "2026-07-13T16:54:44.007Z",
+          "683ddd2c24b5a2e114af15cb": "2026-08-17T18:45:44.248Z",
+          "6813b6d546e731854c7ac820": "2026-08-27T13:45:04.844Z",
+          "6813b6d546e731854c7ac823": "2026-08-06T05:09:30.383Z",
+          "6813b6d546e731854c7ac826": "2026-08-06T22:33:08.155Z"
+        },
+        "coreDevelopment": 150.50052136667944,
+        "averageDevelopment": 215.56,
+        "currentDevelopment": 280.62,
+        "currentPopulation": 106,
+        "defensivePacts": [
+          "6813b6d546e731854c7ac85f",
+          "6813b6d546e731854c7ac832",
+          "6813b6d446e731854c7ac7a2",
+          "6813b6d546e731854c7ac852",
+          "683ddd2c24b5a2e114af15b5"
+        ],
+        "allianceId": "6a2965afbc253b28fcf0d1c7",
+        "rulingParty": "6a148dfbdf75b6f43b9d478c"
+      }
+    }
+  },
+  "6813b6d446e731854c7ac7a2": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 9,
+          "market": 1,
+          "selfWork": 4
+        },
+        "unrest": {
+          "bar": 0,
+          "barMax": 21257,
+          "lastContributionAt": "2026-08-28T10:33:07.867Z"
+        },
+        "_id": "6813b6d446e731854c7ac7a2",
+        "name": "Italy",
+        "code": "it",
+        "money": 398.2651000000014,
+        "orgs": [
+          "6813b6e83e57e0601e792add"
+        ],
+        "allies": [
+          "6813b6d446e731854c7ac7b8",
+          "6813b6d446e731854c7ac7ae",
+          "6813b6d446e731854c7ac7eb",
+          "683ddd2c24b5a2e114af15c3",
+          "6813b6d446e731854c7ac79a",
+          "6813b6d446e731854c7ac7b0",
+          "6813b6d446e731854c7ac7ef",
+          "6873d0ea1758b40e712b5f1f",
+          "6813b6d546e731854c7ac862",
+          "6813b6d446e731854c7ac7bc",
+          "6813b6d546e731854c7ac845",
+          "6813b6d446e731854c7ac7b2"
+        ],
+        "warsWith": [
+          "6813b6d446e731854c7ac7b6",
+          "6813b6d546e731854c7ac865",
+          "6813b6d446e731854c7ac79c",
+          "6813b6d546e731854c7ac82f",
+          "683ddd2c24b5a2e114af15c7",
+          "6813b6d446e731854c7ac7f5",
+          "6813b6d546e731854c7ac811",
+          "6813b6d546e731854c7ac814",
+          "6813b6d546e731854c7ac817",
+          "6813b6d446e731854c7ac7ba",
+          "6813b6d446e731854c7ac80e",
+          "6813b6d546e731854c7ac8a6",
+          "6813b6d546e731854c7ac8a0",
+          "6873d0ea1758b40e712b5f40",
+          "6813b6d546e731854c7ac852"
+        ],
+        "scheme": "green",
+        "mapAccent": "normal",
+        "__v": 408,
+        "strategicResources": {
+          "resources": {
+            "diamonds": [
+              "681a1795a55a0e2b88d5ae39"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 5,
+            "developmentPercent": 5
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 0,
+            "rank": 41,
+            "tier": "gold"
+          },
+          "countryDamages": {
+            "value": 5643500257,
+            "rank": 14,
+            "tier": "platinum"
+          },
+          "weeklyCountryDamages": {
+            "value": 390383857,
+            "rank": 12,
+            "tier": "platinum"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 983334.6523929471,
+            "rank": 79,
+            "tier": "silver"
+          },
+          "countryDevelopment": {
+            "value": 425.18,
+            "rank": 12,
+            "tier": "platinum"
+          },
+          "countryActivePopulation": {
+            "value": 397,
+            "rank": 8,
+            "tier": "diamond"
+          },
+          "countryWealth": {
+            "value": 22470.739441865277,
+            "rank": 19,
+            "tier": "platinum"
+          },
+          "countryBounty": {
+            "value": 181849.09404375765,
+            "rank": 22,
+            "tier": "platinum"
+          },
+          "countryProductionBonus": {
+            "value": 5,
+            "rank": 28,
+            "tier": "platinum"
+          }
+        },
+        "currentBattleOrder": "6864b9d2e9ce9119612f4530",
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "discordUrl": "https://discord.gg/GwbGPQ7hz7",
+        "specializedItem": "steel",
+        "pinnedArticle": "69bd929002c7ba0c347174fa",
+        "nonAggressionUntil": {
+          "6813b6d546e731854c7ac8ac": "2026-05-30T20:04:55.141Z",
+          "6813b6d446e731854c7ac7b4": "2026-06-10T07:55:46.308Z",
+          "683ddd2c24b5a2e114af15fd": "2026-05-30T20:03:36.892Z",
+          "6813b6d546e731854c7ac886": "2026-05-22T10:49:35.626Z",
+          "6873d0ea1758b40e712b5f7c": "2026-05-26T10:36:25.052Z",
+          "683ddd2c24b5a2e114af15d7": "2026-06-08T17:30:25.448Z",
+          "6813b6d446e731854c7ac7eb": "2026-05-30T23:07:39.167Z",
+          "6873d0ea1758b40e712b5f22": "2026-05-25T05:40:03.877Z",
+          "6813b6d546e731854c7ac848": "2026-06-08T17:30:21.876Z",
+          "6813b6d446e731854c7ac7a0": "2026-06-10T19:10:24.684Z",
+          "6813b6d446e731854c7ac7e8": "2026-06-06T06:04:24.104Z",
+          "6873d0ea1758b40e712b5f25": "2026-05-30T20:03:40.565Z",
+          "6813b6d446e731854c7ac7fb": "2026-05-28T05:56:07.391Z",
+          "6873d0ea1758b40e712b5f3d": "2026-08-26T19:43:24.813Z",
+          "6813b6d446e731854c7ac79a": "2026-08-02T12:05:41.726Z",
+          "6813b6d546e731854c7ac82c": "2026-06-10T16:14:50.836Z",
+          "6873d0ea1758b40e712b5f67": "2026-06-10T03:49:01.207Z",
+          "6813b6d546e731854c7ac883": "2026-05-30T19:30:50.418Z",
+          "6873d0ea1758b40e712b5f5c": "2026-05-30T19:30:54.105Z",
+          "6873d0ea1758b40e712b5f2b": "2026-05-30T20:03:33.935Z",
+          "6813b6d446e731854c7ac7b2": "2026-08-21T11:28:31.084Z",
+          "6813b6d446e731854c7ac7e5": "2026-06-10T03:48:58.648Z",
+          "6873d0ea1758b40e712b5f1f": "2026-05-30T22:09:14.495Z",
+          "6813b6d546e731854c7ac832": "2026-06-09T00:17:42.722Z",
+          "6813b6d446e731854c7ac7bc": "2026-05-31T06:02:09.737Z",
+          "6813b6d446e731854c7ac7a4": "2026-08-18T13:53:32.179Z",
+          "683ddd2c24b5a2e114af1612": "2026-06-01T19:51:27.609Z",
+          "6813b6d446e731854c7ac7ef": "2026-06-03T09:13:09.930Z",
+          "6813b6d546e731854c7ac83c": "2026-06-10T03:48:55.973Z",
+          "6813b6d546e731854c7ac845": "2026-06-10T11:45:27.223Z",
+          "6813b6d546e731854c7ac85f": "2026-06-03T14:45:16.622Z",
+          "683ddd2c24b5a2e114af15c3": "2026-06-04T09:50:36.913Z",
+          "6813b6d446e731854c7ac7be": "2026-06-05T20:30:04.080Z",
+          "6813b6d446e731854c7ac7a6": "2026-08-09T06:31:36.916Z",
+          "6873d0ea1758b40e712b5eed": "2026-06-08T17:42:13.920Z",
+          "6813b6d546e731854c7ac842": "2026-06-09T00:17:36.451Z",
+          "6873d0ea1758b40e712b5f6a": "2026-06-09T01:26:06.284Z",
+          "6813b6d546e731854c7ac84e": "2026-08-27T09:04:42.993Z",
+          "696a81da63e2489f47e5a28c": "2026-08-07T11:58:18.057Z",
+          "6873d0ea1758b40e712b5ee9": "2026-07-06T18:12:04.057Z",
+          "6813b6d446e731854c7ac7a8": "2026-07-31T09:43:30.785Z",
+          "69614d0e5d798a861630c58e": "2026-08-03T02:32:45.106Z",
+          "6813b6d446e731854c7ac7ac": "2026-08-27T15:30:51.333Z",
+          "6813b6d546e731854c7ac852": "2026-08-09T19:04:44.248Z"
+        },
+        "coreDevelopment": 425.1587840618381,
+        "averageDevelopment": 425.17,
+        "currentDevelopment": 425.18,
+        "currentPopulation": 425,
+        "allianceId": "6a2965afbc253b28fcf0d1c7",
+        "defensivePacts": [
+          "6813b6d446e731854c7ac79a",
+          "6813b6d446e731854c7ac7b2",
+          "6873d0ea1758b40e712b5f3d",
+          "6813b6d546e731854c7ac8c4",
+          "6813b6d546e731854c7ac85f",
+          "6813b6d446e731854c7ac7be",
+          "6813b6d546e731854c7ac83c",
+          "6813b6d546e731854c7ac886",
+          "6813b6d446e731854c7ac7eb",
+          "683ddd2c24b5a2e114af1612",
+          "683ddd2c24b5a2e114af15d7",
+          "6813b6d546e731854c7ac848",
+          "6813b6d446e731854c7ac7b4",
+          "683ddd2c24b5a2e114af15c3",
+          "6873d0ea1758b40e712b5eeb",
+          "6813b6d446e731854c7ac7bc",
+          "6813b6d546e731854c7ac842",
+          "696a81da63e2489f47e5a28c",
+          "683ddd2c24b5a2e114af15b5"
+        ],
+        "enemy": "6813b6d446e731854c7ac7f5",
+        "rulingParty": "69bf4483f43e5ce727ce8d5f"
+      }
+    }
+  },
+  "6813b6d546e731854c7ac829": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 9,
+          "market": 1,
+          "selfWork": 1
+        },
+        "unrest": {
+          "barMax": 17116,
+          "bar": 1,
+          "lastContributionAt": "2026-08-29T08:09:51.143Z"
+        },
+        "_id": "6813b6d546e731854c7ac829",
+        "name": "Indonesia",
+        "code": "id",
+        "money": 21.303299999999687,
+        "orgs": [
+          "6813b6ef3e57e0601e792ccc"
+        ],
+        "allies": [
+          "6813b6d546e731854c7ac87d",
+          "6813b6d546e731854c7ac865"
+        ],
+        "warsWith": [
+          "6813b6d546e731854c7ac820",
+          "6813b6d546e731854c7ac862",
+          "6813b6d546e731854c7ac883",
+          "683ddd2c24b5a2e114af15b5",
+          "6873d0ea1758b40e712b5f19",
+          "6873d0ea1758b40e712b5f56",
+          "683ddd2c24b5a2e114af15d9",
+          "6813b6d546e731854c7ac82c"
+        ],
+        "scheme": "red",
+        "mapAccent": "dark",
+        "__v": 209,
+        "strategicResources": {
+          "resources": {
+            "coal": [
+              "6813b7089403bc4170a5d8df"
+            ],
+            "uranium": [
+              "6813b70b9403bc4170a5da7a"
+            ],
+            "lithium": [
+              "6813b70b9403bc4170a5da65"
+            ],
+            "rareEarths": [
+              "683ddd3f36dbc90b780475d1"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 20,
+            "developmentPercent": 20
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 3,
+            "rank": 22,
+            "tier": "platinum"
+          },
+          "countryDamages": {
+            "value": 3405291693,
+            "rank": 25,
+            "tier": "platinum"
+          },
+          "weeklyCountryDamages": {
+            "value": 483632472,
+            "rank": 9,
+            "tier": "diamond"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 1325020.4712328766,
+            "rank": 60,
+            "tier": "gold"
+          },
+          "countryDevelopment": {
+            "value": 373.37,
+            "rank": 13,
+            "tier": "platinum"
+          },
+          "countryActivePopulation": {
+            "value": 365,
+            "rank": 10,
+            "tier": "platinum"
+          },
+          "countryWealth": {
+            "value": 38491.67585068179,
+            "rank": 6,
+            "tier": "diamond"
+          },
+          "countryBounty": {
+            "value": 96125.60087300176,
+            "rank": 36,
+            "tier": "platinum"
+          },
+          "countryProductionBonus": {
+            "value": 20,
+            "rank": 10,
+            "tier": "platinum"
+          }
+        },
+        "currentBattleOrder": "6865c3665841fc53d82a42bb",
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "specializedItem": "iron",
+        "discordUrl": "https://discord.com/invite/ahXEE3xmr8",
+        "nonAggressionUntil": {
+          "6813b6d546e731854c7ac880": "2026-08-15T23:56:36.146Z",
+          "6813b6d446e731854c7ac79e": "2026-06-11T18:35:40.758Z",
+          "683ddd2c24b5a2e114af15d1": "2026-06-11T16:39:23.887Z",
+          "6813b6d446e731854c7ac802": "2026-05-27T00:33:16.418Z",
+          "6813b6d546e731854c7ac826": "2026-08-20T09:32:24.560Z",
+          "683ddd2c24b5a2e114af15c9": "2026-05-28T00:59:07.906Z",
+          "683ddd2c24b5a2e114af15d9": "2026-05-29T14:47:06.762Z",
+          "6813b6d446e731854c7ac7f2": "2026-06-07T16:05:58.765Z",
+          "6813b6d446e731854c7ac79c": "2026-05-31T02:02:47.912Z",
+          "6813b6d546e731854c7ac86b": "2026-06-03T09:03:02.104Z",
+          "6813b6d546e731854c7ac8a6": "2026-06-03T09:14:38.587Z",
+          "6813b6d446e731854c7ac7aa": "2026-06-05T22:35:16.562Z",
+          "687eab339142f76907295e50": "2026-06-12T07:10:18.908Z",
+          "6813b6d546e731854c7ac858": "2026-06-07T00:07:30.145Z",
+          "6813b6d446e731854c7ac7a8": "2026-06-07T00:07:32.764Z",
+          "6813b6d546e731854c7ac85c": "2026-06-07T23:04:43.930Z",
+          "6813b6d446e731854c7ac7ac": "2026-06-09T08:02:34.325Z",
+          "6813b6d446e731854c7ac7b6": "2026-06-11T16:39:30.582Z",
+          "6813b6d546e731854c7ac8da": "2026-06-11T04:40:32.850Z",
+          "683ddd2c24b5a2e114af160f": "2026-06-13T03:06:52.523Z",
+          "6813b6d446e731854c7ac7b8": "2026-06-24T04:07:34.295Z",
+          "683ddd2c24b5a2e114af15cb": "2026-07-20T11:42:48.910Z",
+          "6813b6d546e731854c7ac87d": "2026-08-15T09:21:40.120Z",
+          "6873d0ea1758b40e712b5f56": "2026-08-06T00:34:12.380Z",
+          "6873d0ea1758b40e712b5f67": "2026-08-15T03:42:16.948Z",
+          "683ddd2c24b5a2e114af15d3": "2026-08-17T16:59:48.980Z",
+          "6813b6d546e731854c7ac82c": "2026-08-25T14:06:42.932Z",
+          "683ddd2c24b5a2e114af160c": "2026-08-30T16:48:37.041Z"
+        },
+        "coreDevelopment": 342.32219640618274,
+        "averageDevelopment": 357.85,
+        "currentDevelopment": 373.37,
+        "currentPopulation": 668,
+        "defensivePacts": [
+          "6813b6d546e731854c7ac85c",
+          "6813b6d446e731854c7ac7b6",
+          "6813b6d446e731854c7ac7ac",
+          "683ddd2c24b5a2e114af1609",
+          "6813b6d446e731854c7ac7fe",
+          "6873d0ea1758b40e712b5ee9",
+          "6873d0ea1758b40e712b5f4f",
+          "6813b6d546e731854c7ac8da",
+          "683ddd2c24b5a2e114af15d1",
+          "6813b6d546e731854c7ac87d",
+          "6813b6d446e731854c7ac7f2",
+          "683ddd2c24b5a2e114af15c9",
+          "683ddd2c24b5a2e114af15b9",
+          "683ddd2c24b5a2e114af160f",
+          "6813b6d546e731854c7ac8a6",
+          "6813b6d546e731854c7ac8a3",
+          "683ddd2c24b5a2e114af15cd",
+          "6813b6d546e731854c7ac865",
+          "6873d0ea1758b40e712b5f40",
+          "6813b6d446e731854c7ac7f5",
+          "683ddd2c24b5a2e114af1606",
+          "6813b6d446e731854c7ac7ba",
+          "6813b6d546e731854c7ac8d4"
+        ],
+        "allianceId": "6a29edc6ee031e842c839766",
+        "pinnedArticle": "6a4ebf4a8ded8948f0ea351e",
+        "rulingParty": "698d896724e6e5911b79a8d5",
+        "enemy": "683ddd2c24b5a2e114af15d9"
+      }
+    }
+  },
+  "683ddd2c24b5a2e114af1609": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 5,
+          "market": 1,
+          "selfWork": 2
+        },
+        "unrest": {
+          "barMax": 3100,
+          "bar": 5,
+          "lastContributionAt": "2026-08-28T17:47:27.890Z"
+        },
+        "_id": "683ddd2c24b5a2e114af1609",
+        "name": "Thailand",
+        "code": "th",
+        "money": 91.73800000000003,
+        "orgs": [
+          "683ddd3a13ad55072ce4b6f0"
+        ],
+        "allies": [
+          "6813b6d546e731854c7ac8ce",
+          "6873d0ea1758b40e712b5f4f"
+        ],
+        "warsWith": [
+          "6813b6d446e731854c7ac7b8",
+          "6813b6d546e731854c7ac862",
+          "6813b6d446e731854c7ac79a",
+          "6813b6d446e731854c7ac7ae",
+          "6813b6d546e731854c7ac820",
+          "6873d0ea1758b40e712b5f6a",
+          "683ddd2c24b5a2e114af15bb",
+          "683ddd2c24b5a2e114af15fa",
+          "683ddd2c24b5a2e114af15d9"
+        ],
+        "scheme": "purple",
+        "mapAccent": "normal",
+        "__v": 102,
+        "strategicResources": {
+          "resources": {
+            "uranium": [
+              "683ddd3e36dbc90b780474c4"
+            ],
+            "lithium": [
+              "683ddd3f36dbc90b7804757d"
+            ],
+            "rareEarths": [
+              "683ddd3e36dbc90b780474e9"
+            ],
+            "coal": [
+              "683ddd3f36dbc90b78047586"
+            ],
+            "gold": [
+              "683ddd3e36dbc90b780474d9"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 25,
+            "developmentPercent": 25
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 4,
+            "rank": 17,
+            "tier": "platinum"
+          },
+          "countryDamages": {
+            "value": 919310799,
+            "rank": 66,
+            "tier": "gold"
+          },
+          "weeklyCountryDamages": {
+            "value": 69804736,
+            "rank": 58,
+            "tier": "gold"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 1702554.536585366,
+            "rank": 42,
+            "tier": "gold"
+          },
+          "countryDevelopment": {
+            "value": 88.4,
+            "rank": 42,
+            "tier": "gold"
+          },
+          "countryActivePopulation": {
+            "value": 41,
+            "rank": 62,
+            "tier": "gold"
+          },
+          "countryWealth": {
+            "value": 6414.453336078314,
+            "rank": 65,
+            "tier": "gold"
+          },
+          "countryBounty": {
+            "value": 33252.336734,
+            "rank": 65,
+            "tier": "gold"
+          },
+          "countryProductionBonus": {
+            "value": 25,
+            "rank": 7,
+            "tier": "diamond"
+          }
+        },
+        "currentBattleOrder": "6855c0d0e21daeeba2c789a3",
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "specializedItem": "steel",
+        "pinnedArticle": "6a01e81bd65d2ff03d6b76a7",
+        "nonAggressionUntil": {
+          "683ddd2c24b5a2e114af15b9": "2026-05-23T17:34:16.796Z",
+          "6813b6d446e731854c7ac7f2": "2026-05-24T17:05:52.702Z",
+          "6813b6d446e731854c7ac79c": "2026-05-30T20:01:18.119Z",
+          "6813b6d446e731854c7ac7a8": "2026-05-26T19:53:25.386Z",
+          "6813b6d446e731854c7ac7aa": "2026-05-26T21:57:29.141Z",
+          "6873d0ea1758b40e712b5ef1": "2026-05-28T01:25:31.732Z",
+          "683ddd2c24b5a2e114af160c": "2026-08-30T06:27:05.959Z",
+          "683ddd2c24b5a2e114af15c9": "2026-05-29T12:10:10.945Z",
+          "6873d0ea1758b40e712b5ee7": "2026-05-29T20:02:11.580Z",
+          "6813b6d546e731854c7ac85c": "2026-05-29T20:02:14.177Z",
+          "6873d0ea1758b40e712b5f7c": "2026-05-29T20:02:17.291Z",
+          "6873d0ea1758b40e712b5ee9": "2026-05-29T20:27:35.470Z",
+          "6813b6d546e731854c7ac8c1": "2026-05-29T20:27:37.924Z",
+          "6873d0ea1758b40e712b5ef5": "2026-05-30T09:34:25.974Z",
+          "6813b6d546e731854c7ac8a0": "2026-05-30T09:34:28.724Z",
+          "6813b6d546e731854c7ac8be": "2026-05-31T21:23:05.192Z",
+          "683ddd2c24b5a2e114af15d7": "2026-06-01T08:01:20.262Z",
+          "6813b6d546e731854c7ac8a6": "2026-08-02T07:25:43.184Z",
+          "683ddd2c24b5a2e114af15f7": "2026-06-10T23:38:08.839Z",
+          "6813b6d446e731854c7ac7ae": "2026-06-13T07:46:51.070Z",
+          "683ddd2c24b5a2e114af15d9": "2026-07-26T14:16:13.933Z",
+          "6813b6d446e731854c7ac7c0": "2026-07-30T12:23:15.679Z",
+          "683ddd2c24b5a2e114af15d5": "2026-08-12T08:54:58.707Z",
+          "683ddd2c24b5a2e114af160f": "2026-08-12T14:19:54.282Z",
+          "6813b6d546e731854c7ac845": "2026-08-13T04:13:34.337Z",
+          "6813b6d546e731854c7ac8c4": "2026-08-16T13:11:27.120Z",
+          "683ddd2c24b5a2e114af15cd": "2026-08-28T11:42:13.988Z"
+        },
+        "discordUrl": "https://discord.gg/gUHnyGSUtN",
+        "coreDevelopment": 62.00604210962194,
+        "averageDevelopment": 75.2,
+        "currentDevelopment": 88.4,
+        "currentPopulation": 47,
+        "allianceId": "6a29edc6ee031e842c839766",
+        "defensivePacts": [
+          "6813b6d446e731854c7ac79c",
+          "6813b6d446e731854c7ac7fe",
+          "6813b6d546e731854c7ac829",
+          "6873d0ea1758b40e712b5f4f",
+          "6813b6d546e731854c7ac8da",
+          "6873d0ea1758b40e712b5ee9",
+          "6813b6d546e731854c7ac85c",
+          "6813b6d546e731854c7ac87d",
+          "6813b6d446e731854c7ac7ac",
+          "683ddd2c24b5a2e114af160f",
+          "6813b6d546e731854c7ac8a6"
+        ],
+        "enemy": "6813b6d546e731854c7ac862",
+        "rulingParty": "6a6dc40d5e5b28c5bc1d8fb7"
+      }
+    }
+  },
+  "6813b6d446e731854c7ac805": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 7,
+          "market": 1,
+          "selfWork": 0.01
+        },
+        "dates": {
+          "lastAllianceLeftAt": "2026-07-23T15:56:54.469Z"
+        },
+        "unrest": {
+          "barMax": 948,
+          "bar": 0,
+          "lastContributionAt": "2026-08-10T17:00:12.909Z"
+        },
+        "_id": "6813b6d446e731854c7ac805",
+        "name": "Slovakia",
+        "code": "sk",
+        "money": 4.219999999999943,
+        "orgs": [
+          "6813b6ed3e57e0601e792c3d"
+        ],
+        "allies": [
+          "6813b6d446e731854c7ac7ae",
+          "6813b6d546e731854c7ac826",
+          "6813b6d446e731854c7ac7b0"
+        ],
+        "warsWith": [
+          "6813b6d546e731854c7ac8a6"
+        ],
+        "scheme": "sand",
+        "mapAccent": "light",
+        "__v": 23,
+        "strategicResources": {
+          "resources": {
+            "coal": [
+              "6813b7059403bc4170a5d73e"
+            ],
+            "gold": [
+              "6813b7069403bc4170a5d840"
+            ],
+            "rareEarths": [
+              "6813b7049403bc4170a5d72c"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 15,
+            "developmentPercent": 15
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 3,
+            "rank": 22,
+            "tier": "platinum"
+          },
+          "countryDamages": {
+            "value": 146566379,
+            "rank": 160,
+            "tier": "bronze"
+          },
+          "weeklyCountryDamages": {
+            "value": 18606408,
+            "rank": 109,
+            "tier": "bronze"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 1240427.2,
+            "rank": 66,
+            "tier": "silver"
+          },
+          "countryDevelopment": {
+            "value": 51.160000000000004,
+            "rank": 60,
+            "tier": "gold"
+          },
+          "countryActivePopulation": {
+            "value": 15,
+            "rank": 121,
+            "tier": "bronze"
+          },
+          "countryWealth": {
+            "value": 25570.564736091572,
+            "rank": 14,
+            "tier": "platinum"
+          },
+          "countryBounty": {
+            "value": 3848.1298329789997,
+            "rank": 172,
+            "tier": "bronze"
+          },
+          "countryProductionBonus": {
+            "value": 15,
+            "rank": 17,
+            "tier": "platinum"
+          }
+        },
+        "currentBattleOrder": "685c2a381fedc93edb3b5166",
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "specializedItem": "petroleum",
+        "discordUrl": "https://discord.gg/et7hZMqbep",
+        "nonAggressionUntil": {
+          "683ddd2c24b5a2e114af15bf": "2026-05-26T01:10:31.925Z",
+          "6873d0ea1758b40e712b5f4f": "2026-06-06T00:39:35.059Z",
+          "6813b6d546e731854c7ac8c1": "2026-06-23T11:01:40.489Z",
+          "6813b6d446e731854c7ac7b0": "2026-08-07T12:09:48.324Z",
+          "6813b6d446e731854c7ac79c": "2026-08-08T09:43:29.408Z",
+          "6813b6d546e731854c7ac865": "2026-08-18T07:55:48.344Z",
+          "6873d0ea1758b40e712b5ee9": "2026-08-23T18:37:31.073Z"
+        },
+        "coreDevelopment": 18.971647383068493,
+        "averageDevelopment": 35.07,
+        "currentDevelopment": 51.16,
+        "currentPopulation": 16,
+        "defensivePacts": [
+          "6813b6d546e731854c7ac82c",
+          "6813b6d546e731854c7ac883",
+          "6813b6d446e731854c7ac7b0",
+          "683ddd2c24b5a2e114af15cb",
+          "6873d0ea1758b40e712b5f56",
+          "683ddd2c24b5a2e114af15d9"
+        ],
+        "rulingParty": "69e1fbfa9e86ddd195e971b6",
+        "allianceId": "6a7329264c454982a9e6bdb2",
+        "pinnedArticle": "6a7c51a9135df1b5f118e891",
+        "enemy": "6813b6d546e731854c7ac829"
+      }
+    }
+  },
+  "6813b6d546e731854c7ac85f": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 3,
+          "market": 1,
+          "selfWork": 1
+        },
+        "dates": {
+          "lastAllianceLeftAt": "2026-06-20T20:27:29.680Z"
+        },
+        "unrest": {
+          "bar": 10,
+          "lastContributionAt": "2026-08-08T23:03:17.601Z",
+          "barMax": 5397
+        },
+        "_id": "6813b6d546e731854c7ac85f",
+        "name": "Colombia",
+        "code": "co",
+        "money": 3.071499999998916,
+        "orgs": [
+          "6813b6f33e57e0601e792dd0"
+        ],
+        "allies": [
+          "6813b6d546e731854c7ac832",
+          "683ddd2c24b5a2e114af15c3",
+          "6813b6d546e731854c7ac848",
+          "6813b6d546e731854c7ac8ac",
+          "6873d0ea1758b40e712b5f6d",
+          "6813b6d446e731854c7ac7e5",
+          "6873d0ea1758b40e712b5f34",
+          "6813b6d546e731854c7ac883",
+          "6873d0ea1758b40e712b5f2b",
+          "6813b6d546e731854c7ac82c",
+          "6813b6d446e731854c7ac7bc",
+          "6873d0ea1758b40e712b5f67",
+          "6813b6d546e731854c7ac862",
+          "6813b6d446e731854c7ac7b2"
+        ],
+        "warsWith": [
+          "6813b6d546e731854c7ac8bb",
+          "6813b6d546e731854c7ac85c",
+          "6813b6d546e731854c7ac8a6",
+          "6813b6d546e731854c7ac858",
+          "6813b6d546e731854c7ac82f",
+          "6813b6d546e731854c7ac855",
+          "6813b6d546e731854c7ac83f",
+          "6813b6d546e731854c7ac899",
+          "6813b6d546e731854c7ac8b8"
+        ],
+        "scheme": "yellow",
+        "mapAccent": "light",
+        "__v": 241,
+        "strategicResources": {
+          "resources": {
+            "gold": [
+              "6813b7099403bc4170a5d9b1"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 5,
+            "developmentPercent": 5
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 2,
+            "rank": 25,
+            "tier": "platinum"
+          },
+          "countryDamages": {
+            "value": 1514004428,
+            "rank": 49,
+            "tier": "gold"
+          },
+          "weeklyCountryDamages": {
+            "value": 71559974,
+            "rank": 56,
+            "tier": "gold"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 795110.8222222222,
+            "rank": 92,
+            "tier": "silver"
+          },
+          "countryDevelopment": {
+            "value": 123.41,
+            "rank": 34,
+            "tier": "platinum"
+          },
+          "countryActivePopulation": {
+            "value": 90,
+            "rank": 37,
+            "tier": "gold"
+          },
+          "countryWealth": {
+            "value": 1540.9786412333108,
+            "rank": 146,
+            "tier": "bronze"
+          },
+          "countryBounty": {
+            "value": 57021.24379305471,
+            "rank": 47,
+            "tier": "gold"
+          },
+          "countryProductionBonus": {
+            "value": 5,
+            "rank": 28,
+            "tier": "platinum"
+          }
+        },
+        "currentBattleOrder": "682ac583a3b5559874bca415",
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "discordUrl": "https://discord.gg/uhsWqTejgM",
+        "nonAggressionUntil": {
+          "6873d0ea1758b40e712b5f1f": "2026-05-22T06:39:14.227Z",
+          "6813b6d546e731854c7ac8ac": "2026-05-29T02:29:07.269Z",
+          "6813b6d446e731854c7ac79a": "2026-05-25T22:04:59.683Z",
+          "6813b6d546e731854c7ac886": "2026-05-25T22:05:15.969Z",
+          "6813b6d546e731854c7ac823": "2026-05-25T22:05:22.893Z",
+          "6873d0ea1758b40e712b5f2b": "2026-05-30T14:45:16.331Z",
+          "6873d0ea1758b40e712b5f79": "2026-05-25T22:05:30.528Z",
+          "6813b6d446e731854c7ac7b2": "2026-05-25T23:58:34.600Z",
+          "6873d0ea1758b40e712b5f34": "2026-05-25T23:58:45.512Z",
+          "6813b6d546e731854c7ac83c": "2026-05-26T00:04:30.795Z",
+          "6813b6d446e731854c7ac7a0": "2026-05-26T17:42:34.337Z",
+          "6813b6d546e731854c7ac855": "2026-05-26T22:32:40.328Z",
+          "6813b6d446e731854c7ac7e5": "2026-05-27T05:58:36.771Z",
+          "6813b6d546e731854c7ac82c": "2026-05-30T21:35:45.121Z",
+          "6873d0ea1758b40e712b5f22": "2026-05-30T14:45:06.800Z",
+          "6813b6d546e731854c7ac883": "2026-05-30T14:45:11.677Z",
+          "6813b6d546e731854c7ac845": "2026-06-10T09:23:55.295Z",
+          "6873d0ea1758b40e712b5f56": "2026-05-30T21:35:48.600Z",
+          "6813b6d546e731854c7ac820": "2026-05-30T21:35:51.466Z",
+          "6873d0ea1758b40e712b5f59": "2026-05-30T21:42:30.871Z",
+          "683ddd2c24b5a2e114af1612": "2026-06-04T13:23:21.289Z",
+          "6813b6d546e731854c7ac862": "2026-06-02T22:25:50.299Z",
+          "6873d0ea1758b40e712b5f25": "2026-06-02T22:25:58.148Z",
+          "683ddd2c24b5a2e114af15fd": "2026-06-03T00:12:02.970Z",
+          "6813b6d446e731854c7ac7b4": "2026-06-09T21:54:30.725Z",
+          "6873d0ea1758b40e712b5f67": "2026-06-03T00:12:22.392Z",
+          "6813b6d446e731854c7ac7a2": "2026-06-03T14:45:16.622Z",
+          "6813b6d446e731854c7ac7ef": "2026-06-05T00:09:46.269Z",
+          "6813b6d546e731854c7ac8a9": "2026-06-06T11:47:56.783Z",
+          "6813b6d446e731854c7ac7a4": "2026-06-10T14:18:31.489Z",
+          "6813b6d446e731854c7ac7b8": "2026-06-10T17:19:38.307Z",
+          "6813b6d546e731854c7ac858": "2026-06-15T02:30:30.404Z",
+          "6813b6d546e731854c7ac899": "2026-07-12T22:02:08.517Z",
+          "687eab339142f76907295e50": "2026-07-02T13:53:35.267Z",
+          "6813b6d446e731854c7ac7a6": "2026-07-12T16:38:23.911Z",
+          "683ddd2c24b5a2e114af15d1": "2026-08-17T12:04:19.591Z"
+        },
+        "coreDevelopment": 107.94039292433354,
+        "averageDevelopment": 115.68,
+        "currentDevelopment": 123.41,
+        "currentPopulation": 99,
+        "allianceId": "6a2965afbc253b28fcf0d1c7",
+        "defensivePacts": [
+          "6813b6d446e731854c7ac7e5",
+          "6813b6d546e731854c7ac848",
+          "6873d0ea1758b40e712b5f79",
+          "683ddd2c24b5a2e114af1612",
+          "6813b6d546e731854c7ac83c",
+          "6813b6d446e731854c7ac7a2",
+          "6813b6d546e731854c7ac832",
+          "683ddd2c24b5a2e114af15c3",
+          "6813b6d546e731854c7ac8ac",
+          "6813b6d546e731854c7ac8c4",
+          "6873d0ea1758b40e712b5f1c",
+          "6813b6d446e731854c7ac7c0",
+          "6873d0ea1758b40e712b5f3d",
+          "6813b6d446e731854c7ac7e8",
+          "696a81da63e2489f47e5a28c",
+          "6813b6d446e731854c7ac7eb",
+          "6813b6d546e731854c7ac886",
+          "6873d0ea1758b40e712b5f76"
+        ],
+        "pinnedArticle": "6a5ff979bcfca7e78b927f94",
+        "enemy": "6813b6d546e731854c7ac899",
+        "rulingParty": "69a1106dce3fdbcd3bed8a33"
+      }
+    }
+  },
+  "6813b6d446e731854c7ac7c0": {
+    "result": {
+      "data": {
+        "taxes": {
+          "income": 8.5,
+          "market": 1,
+          "selfWork": 5
+        },
+        "unrest": {
+          "barMax": 6278,
+          "bar": 2,
+          "lastContributionAt": "2026-08-28T04:39:17.322Z"
+        },
+        "_id": "6813b6d446e731854c7ac7c0",
+        "name": "Latvia",
+        "code": "lv",
+        "money": 465.6124999999985,
+        "orgs": [
+          "6813b6ea3e57e0601e792b94"
+        ],
+        "allies": [
+          "6813b6d446e731854c7ac7b8",
+          "6813b6d446e731854c7ac7ac",
+          "6813b6d446e731854c7ac7e5",
+          "6813b6d446e731854c7ac7ae",
+          "6873d0ea1758b40e712b5f1f",
+          "6813b6d546e731854c7ac835",
+          "6813b6d446e731854c7ac7e2"
+        ],
+        "warsWith": [
+          "6813b6d546e731854c7ac868",
+          "6813b6d546e731854c7ac8c1",
+          "6813b6d546e731854c7ac8a6",
+          "6813b6d546e731854c7ac8b8",
+          "6813b6d546e731854c7ac8ce",
+          "6813b6d546e731854c7ac82f",
+          "6813b6d446e731854c7ac79c",
+          "6813b6d546e731854c7ac8be"
+        ],
+        "scheme": "deepPink",
+        "mapAccent": "dark",
+        "__v": 58,
+        "strategicResources": {
+          "resources": {
+            "coal": [
+              "6813b70c9403bc4170a5db01"
+            ],
+            "gold": [
+              "6813b70d9403bc4170a5db61",
+              "6813b70c9403bc4170a5db19"
+            ],
+            "uranium": [
+              "6813b7059403bc4170a5d76b"
+            ],
+            "rareEarths": [
+              "6813b70c9403bc4170a5db22"
+            ],
+            "lithium": [
+              "6813b70b9403bc4170a5da59"
+            ]
+          },
+          "bonuses": {
+            "productionPercent": 25.5,
+            "developmentPercent": 25.5
+          }
+        },
+        "rankings": {
+          "countryRegionDiff": {
+            "value": 28,
+            "rank": 1,
+            "tier": "master"
+          },
+          "countryDamages": {
+            "value": 4141423569,
+            "rank": 20,
+            "tier": "platinum"
+          },
+          "weeklyCountryDamages": {
+            "value": 273012094,
+            "rank": 19,
+            "tier": "platinum"
+          },
+          "weeklyCountryDamagesPerCitizen": {
+            "value": 2967522.7608695654,
+            "rank": 20,
+            "tier": "platinum"
+          },
+          "countryDevelopment": {
+            "value": 286.93,
+            "rank": 18,
+            "tier": "platinum"
+          },
+          "countryActivePopulation": {
+            "value": 92,
+            "rank": 36,
+            "tier": "platinum"
+          },
+          "countryWealth": {
+            "value": 16546.087521856127,
+            "rank": 29,
+            "tier": "platinum"
+          },
+          "countryBounty": {
+            "value": 130808.20062507261,
+            "rank": 28,
+            "tier": "platinum"
+          },
+          "countryProductionBonus": {
+            "value": 25.5,
+            "rank": 5,
+            "tier": "diamond"
+          }
+        },
+        "currentBattleOrder": "6828ddc8c2260af1c888f4db",
+        "updatedAt": "2026-08-29T16:01:23.296Z",
+        "specializedItem": "lead",
+        "discordUrl": "https://discord.gg/jWzz8pJ4Bb",
+        "pinnedArticle": "69d66aaea9a184a180eba2f0",
+        "nonAggressionUntil": {
+          "6813b6d446e731854c7ac7e2": "2026-08-06T04:23:51.385Z",
+          "6813b6d546e731854c7ac81d": "2026-06-09T15:06:02.808Z",
+          "6813b6d446e731854c7ac7fb": "2026-06-09T16:36:28.169Z",
+          "6813b6d446e731854c7ac7b2": "2026-06-11T12:04:14.128Z",
+          "6813b6d446e731854c7ac7eb": "2026-06-12T05:02:28.708Z",
+          "6813b6d446e731854c7ac7a4": "2026-06-12T08:11:35.550Z",
+          "6813b6d546e731854c7ac848": "2026-06-12T19:05:54.102Z",
+          "6813b6d446e731854c7ac80b": "2026-07-01T08:27:15.971Z",
+          "683ddd2c24b5a2e114af1609": "2026-07-30T12:23:15.679Z",
+          "683ddd2c24b5a2e114af15cf": "2026-08-01T13:52:39.324Z",
+          "6813b6d546e731854c7ac8c4": "2026-08-08T12:14:02.686Z",
+          "683ddd2c24b5a2e114af15d7": "2026-08-10T07:48:41.432Z",
+          "6813b6d546e731854c7ac820": "2026-08-29T11:01:57.755Z"
+        },
+        "coreDevelopment": 125.57752078022365,
+        "averageDevelopment": 206.25,
+        "currentDevelopment": 286.93,
+        "currentPopulation": 100,
+        "enemy": "6813b6d546e731854c7ac868",
+        "allianceId": "6a2967acab5f82249fd8c1c3",
+        "defensivePacts": [
+          "6813b6d446e731854c7ac7ac",
+          "6813b6d446e731854c7ac7ae",
+          "6813b6d446e731854c7ac7b8",
+          "6813b6d446e731854c7ac7ef",
+          "6813b6d446e731854c7ac7a4",
+          "6813b6d446e731854c7ac7e2",
+          "6813b6d546e731854c7ac85f",
+          "6813b6d546e731854c7ac890"
+        ],
+        "rulingParty": "698d04269789b5cb628e1159"
+      }
+    }
+  }
+}

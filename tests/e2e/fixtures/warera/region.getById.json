@@ -1,0 +1,525 @@
+{
+  "6813b70a9403bc4170a5d9f0": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-06-15T16:46:05.314Z"
+        },
+        "_id": "6813b70a9403bc4170a5d9f0",
+        "code": "ua-donbas",
+        "country": "6813b6d546e731854c7ac865",
+        "initialCountry": "6813b6d546e731854c7ac865",
+        "neighbors": [
+          "6813b70a9403bc4170a5d9f3",
+          "6813b70a9403bc4170a5da11",
+          "6813b70a9403bc4170a5da14"
+        ],
+        "isCapital": false,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {
+            "base": {
+              "level": 1,
+              "constructionPoints": 0,
+              "investedMoney": 100,
+              "constructionStartedAt": "2025-05-24T23:06:09.986Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "active",
+              "constructionEndedAt": "2025-05-27T15:13:31.042Z",
+              "statusChangedAt": "2025-06-27T07:47:10.805Z"
+            }
+          },
+          "activeConstructionCount": 0
+        },
+        "name": "Donbas",
+        "mainCity": "Donetsk",
+        "development": 39.33,
+        "baseDevelopment": 39.33,
+        "countryCode": "ua",
+        "position": [
+          37.8028,
+          48.0159
+        ],
+        "biome": "plains",
+        "climate": "moderate",
+        "__v": 31,
+        "resistance": 0,
+        "activeUpgradeLevels": {},
+        "resistanceMax": 3933,
+        "lastBattleEndedAt": "2026-06-15T16:46:05.363Z",
+        "lastResistanceContributionAt": "2026-06-15T04:02:06.993Z",
+        "lastRevoltEndedAt": "2026-06-15T16:46:05.363Z",
+        "currentPopulation": 0
+      }
+    }
+  },
+  "6813b7069403bc4170a5d7e9": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-07-20T04:24:04.059Z"
+        },
+        "_id": "6813b7069403bc4170a5d7e9",
+        "code": "us-hawaii",
+        "country": "6813b6d546e731854c7ac83c",
+        "initialCountry": "6813b6d446e731854c7ac7e5",
+        "neighbors": [
+          "6813b7069403bc4170a5d7f8",
+          "6813b7069403bc4170a5d81c",
+          "6813b7079403bc4170a5d882",
+          "6813b7089403bc4170a5d8df",
+          "6813b7089403bc4170a5d936",
+          "6813b7089403bc4170a5d942",
+          "6813b7099403bc4170a5d9bd",
+          "6813b70b9403bc4170a5da7a",
+          "6813b70b9403bc4170a5da8c"
+        ],
+        "isCapital": false,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {
+            "bunker": {
+              "level": 2,
+              "constructionPoints": 0,
+              "investedMoney": 300,
+              "constructionStartedAt": "2025-06-01T19:19:05.030Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "active",
+              "constructionEndedAt": "2025-06-01T19:44:24.898Z",
+              "statusChangedAt": "2025-06-27T16:40:23.856Z"
+            }
+          },
+          "activeConstructionCount": 0
+        },
+        "name": "Hawaii",
+        "mainCity": "Honolulu",
+        "development": 10.9,
+        "baseDevelopment": 10.9,
+        "countryCode": "us",
+        "position": [
+          -157.8583,
+          21.3069
+        ],
+        "biome": "plains",
+        "climate": "tropical",
+        "__v": 31,
+        "resistance": 1090,
+        "activeUpgradeLevels": {
+          "bunker": 5
+        },
+        "resistanceMax": 1090,
+        "lastResistanceContributionAt": "2026-08-28T04:11:58.582Z",
+        "lastBattleEndedAt": "2026-07-20T04:24:04.073Z",
+        "lastRevoltEndedAt": "2026-07-08T01:59:05.102Z",
+        "currentPopulation": 0
+      }
+    }
+  },
+  "6813b7039403bc4170a5d690": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-07-24T20:24:05.294Z"
+        },
+        "_id": "6813b7039403bc4170a5d690",
+        "code": "it-center",
+        "country": "6813b6d446e731854c7ac7a2",
+        "initialCountry": "6813b6d446e731854c7ac7a2",
+        "neighbors": [
+          "6813b7039403bc4170a5d699",
+          "6813b7039403bc4170a5d69f",
+          "681a1795a55a0e2b88d5ae39",
+          "69614d2720e5425d54d00c56"
+        ],
+        "isCapital": true,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {
+            "bunker": {
+              "level": 1,
+              "constructionPoints": 0,
+              "investedMoney": 100,
+              "constructionStartedAt": "2025-05-30T23:54:11.427Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "active",
+              "constructionEndedAt": "2025-05-31T06:06:42.816Z",
+              "statusChangedAt": "2025-06-14T07:51:12.001Z"
+            }
+          },
+          "activeConstructionCount": 0
+        },
+        "name": "Lazio",
+        "mainCity": "Rome",
+        "development": 60.74,
+        "baseDevelopment": 60.74,
+        "countryCode": "it",
+        "position": [
+          12.4964,
+          41.9028
+        ],
+        "biome": "forest",
+        "climate": "moderate",
+        "__v": 31,
+        "resistance": 0,
+        "activeUpgradeLevels": {},
+        "resistanceMax": 6074,
+        "lastBattleEndedAt": "2026-07-24T20:24:05.330Z",
+        "currentPopulation": 0,
+        "lastResistanceContributionAt": "2026-07-24T08:06:20.500Z",
+        "lastRevoltEndedAt": "2026-07-24T20:24:05.329Z"
+      }
+    }
+  },
+  "6813b7089403bc4170a5d8d3": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-07-24T09:11:04.335Z"
+        },
+        "_id": "6813b7089403bc4170a5d8d3",
+        "code": "id-java",
+        "country": "6813b6d546e731854c7ac829",
+        "initialCountry": "6813b6d546e731854c7ac829",
+        "neighbors": [
+          "6813b7089403bc4170a5d8e5",
+          "6813b7089403bc4170a5d8d6",
+          "6813b7089403bc4170a5d8e2"
+        ],
+        "isCapital": true,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {
+            "base": {
+              "level": 1,
+              "constructionPoints": 0,
+              "investedMoney": 100,
+              "constructionStartedAt": "2025-06-05T23:37:05.382Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "disabled",
+              "constructionEndedAt": "2025-06-06T22:56:03.225Z",
+              "statusChangedAt": "2025-07-05T21:42:37.986Z"
+            },
+            "bunker": {
+              "level": 1,
+              "constructionPoints": 0,
+              "investedMoney": 100,
+              "constructionStartedAt": "2025-06-07T07:11:38.554Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "active",
+              "constructionEndedAt": "2025-06-08T01:56:20.700Z",
+              "statusChangedAt": "2025-07-03T18:58:04.606Z"
+            }
+          },
+          "activeConstructionCount": 0
+        },
+        "name": "Java",
+        "mainCity": "Jakarta",
+        "development": 48.9,
+        "baseDevelopment": 48.9,
+        "countryCode": "id",
+        "position": [
+          106.85,
+          -6.21
+        ],
+        "biome": "plains",
+        "climate": "tropical",
+        "__v": 31,
+        "resistance": 0,
+        "activeUpgradeLevels": {},
+        "resistanceMax": 4890,
+        "lastBattleEndedAt": "2026-07-24T09:11:04.353Z",
+        "lastResistanceContributionAt": "2026-07-23T04:56:35.079Z",
+        "lastRevoltEndedAt": "2026-07-24T09:11:04.352Z",
+        "currentPopulation": 0
+      }
+    }
+  },
+  "683ddd3f36dbc90b7804757d": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-07-25T19:14:05.821Z"
+        },
+        "_id": "683ddd3f36dbc90b7804757d",
+        "code": "th-nakhon-sawan",
+        "country": "683ddd2c24b5a2e114af1609",
+        "initialCountry": "683ddd2c24b5a2e114af1609",
+        "neighbors": [
+          "683ddd3f36dbc90b7804757a",
+          "683ddd3f36dbc90b78047574",
+          "683ddd3e36dbc90b780474d3",
+          "683ddd3f36dbc90b78047577"
+        ],
+        "isCapital": false,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {}
+        },
+        "name": "Nakhon Sawan",
+        "mainCity": "Nakhon Sawan",
+        "development": 12.4,
+        "baseDevelopment": 12.4,
+        "countryCode": "th",
+        "position": [
+          100.1378,
+          15.7047
+        ],
+        "biome": "plains",
+        "climate": "tropical",
+        "__v": 25,
+        "resistance": 0,
+        "resistanceMax": 1240,
+        "lastRevoltEndedAt": "2026-07-25T19:14:05.857Z",
+        "lastBattleEndedAt": "2026-07-25T19:14:05.858Z",
+        "lastResistanceContributionAt": "2026-07-24T22:23:06.295Z",
+        "currentPopulation": 0,
+        "strategicResource": "lithium"
+      }
+    }
+  },
+  "6813b7049403bc4170a5d73b": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-07-03T12:12:21.205Z"
+        },
+        "_id": "6813b7049403bc4170a5d73b",
+        "code": "cz-moravia",
+        "country": "6813b6d446e731854c7ac805",
+        "initialCountry": "6813b6d446e731854c7ac7b0",
+        "neighbors": [
+          "6813b7049403bc4170a5d711",
+          "6813b7049403bc4170a5d714",
+          "6813b7059403bc4170a5d73e",
+          "6813b7059403bc4170a5d741",
+          "6813b7069403bc4170a5d840",
+          "6813b7069403bc4170a5d843"
+        ],
+        "isCapital": false,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {
+            "bunker": {
+              "level": 1,
+              "constructionPoints": 0,
+              "investedMoney": 100,
+              "constructionStartedAt": "2025-06-25T16:26:40.082Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "active",
+              "constructionEndedAt": "2025-06-25T16:50:05.174Z"
+            }
+          },
+          "activeConstructionCount": 0
+        },
+        "name": "Moravia",
+        "mainCity": "Brno",
+        "development": 3.54,
+        "baseDevelopment": 3.54,
+        "countryCode": "cz",
+        "position": [
+          16.6068,
+          49.1951
+        ],
+        "biome": "plains",
+        "climate": "moderate",
+        "__v": 31,
+        "resistance": 354,
+        "activeUpgradeLevels": {},
+        "resistanceMax": 354,
+        "lastResistanceContributionAt": "2026-08-28T08:14:58.036Z",
+        "lastRevoltEndedAt": "2026-06-03T20:17:04.337Z",
+        "lastBattleEndedAt": "2026-06-03T20:17:04.338Z",
+        "currentPopulation": 0
+      }
+    }
+  },
+  "6813b7099403bc4170a5d9a8": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-08-28T08:38:05.947Z"
+        },
+        "_id": "6813b7099403bc4170a5d9a8",
+        "code": "co-carribean",
+        "country": "6813b6d546e731854c7ac85f",
+        "initialCountry": "6813b6d546e731854c7ac85f",
+        "neighbors": [
+          "6813b7099403bc4170a5d9a5",
+          "6813b7099403bc4170a5d9b1",
+          "6813b7099403bc4170a5d9c3",
+          "6813b70b9403bc4170a5daaa"
+        ],
+        "isCapital": false,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {
+            "bunker": {
+              "level": 2,
+              "constructionPoints": 0,
+              "investedMoney": 300,
+              "constructionStartedAt": "2025-06-17T14:46:30.909Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "active",
+              "constructionEndedAt": "2025-06-17T22:41:27.003Z"
+            }
+          },
+          "activeConstructionCount": 0
+        },
+        "name": "Colombian Caribbean",
+        "mainCity": "Barranquilla",
+        "development": 21.59,
+        "baseDevelopment": 21.59,
+        "countryCode": "co",
+        "position": [
+          -74.7964,
+          10.9639
+        ],
+        "biome": "plains",
+        "climate": "tropical",
+        "__v": 31,
+        "resistance": 0,
+        "activeUpgradeLevels": {
+          "base": 3
+        },
+        "resistanceMax": 2159,
+        "lastResistanceContributionAt": "2026-08-27T20:16:31.315Z",
+        "lastBattleEndedAt": "2026-08-28T08:38:05.974Z",
+        "lastRevoltEndedAt": "2026-08-28T08:38:05.974Z",
+        "currentPopulation": 0
+      }
+    }
+  },
+  "6813b7059403bc4170a5d76b": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {},
+        "_id": "6813b7059403bc4170a5d76b",
+        "code": "lv-zemgale-latgale",
+        "country": "6813b6d446e731854c7ac7c0",
+        "initialCountry": "6813b6d446e731854c7ac7c0",
+        "neighbors": [
+          "6813b7059403bc4170a5d75c",
+          "6813b7059403bc4170a5d76e",
+          "6813b7059403bc4170a5d768",
+          "6813b7059403bc4170a5d765",
+          "6813b70a9403bc4170a5da56",
+          "696a81f5882256e1db11821c"
+        ],
+        "isCapital": false,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {}
+        },
+        "name": "Zemgale & Latgale",
+        "mainCity": "Daugavpils",
+        "development": 31.39,
+        "baseDevelopment": 31.39,
+        "countryCode": "lv",
+        "position": [
+          26.5333,
+          55.8833
+        ],
+        "biome": "plains",
+        "climate": "moderate",
+        "__v": 31,
+        "resistance": 0,
+        "resistanceMax": 3139,
+        "currentPopulation": 0,
+        "strategicResource": "uranium",
+        "activeUpgradeLevels": {}
+      }
+    }
+  },
+  "6813b7089403bc4170a5d8dc": {
+    "result": {
+      "data": {
+        "stats": {
+          "investedMoney": 0
+        },
+        "dates": {
+          "lastOwnershipChangeAt": "2026-08-01T10:04:02.017Z"
+        },
+        "_id": "6813b7089403bc4170a5d8dc",
+        "code": "id-maluku",
+        "country": "6813b6d546e731854c7ac829",
+        "initialCountry": "6813b6d546e731854c7ac829",
+        "neighbors": [
+          "6813b7089403bc4170a5d8e2",
+          "6813b7089403bc4170a5d8d9",
+          "6813b7089403bc4170a5d8df",
+          "6873d11594e6b3b7989a4c50"
+        ],
+        "isCapital": false,
+        "isLinkedToCapital": true,
+        "upgradesV2": {
+          "upgrades": {
+            "base": {
+              "level": 1,
+              "constructionPoints": 0,
+              "investedMoney": 100,
+              "constructionStartedAt": "2025-07-04T15:36:57.805Z",
+              "isUnderConstruction": null,
+              "lastConstructions": [],
+              "status": "disabled",
+              "constructionEndedAt": "2025-07-04T15:38:11.050Z",
+              "statusChangedAt": "2025-07-06T14:59:33.973Z"
+            }
+          },
+          "activeConstructionCount": 0
+        },
+        "name": "Maluku",
+        "mainCity": "Ambon",
+        "development": 48.9,
+        "baseDevelopment": 48.9,
+        "countryCode": "id",
+        "position": [
+          128.18,
+          -3.69
+        ],
+        "biome": "plains",
+        "climate": "tropical",
+        "__v": 31,
+        "resistance": 0,
+        "activeUpgradeLevels": {
+          "bunker": 2
+        },
+        "resistanceMax": 4890,
+        "lastBattleEndedAt": "2026-07-25T23:48:05.092Z",
+        "lastResistanceContributionAt": "2026-07-29T13:33:53.192Z",
+        "lastRevoltEndedAt": "2026-06-29T04:10:04.970Z",
+        "currentPopulation": 0
+      }
+    }
+  }
+}
